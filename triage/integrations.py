@@ -1,9 +1,18 @@
 """Slack alerts and Zendesk (pull tickets, write the score back).
 
-Zendesk setup (14-day free trial works):
-  Admin Center > Apps and integrations > Zendesk API > enable token access, add a token.
-  Admin Center > Objects and rules > Ticket fields > add a Number field "Customer effort"; copy its field id.
-  .env: ZENDESK_SUBDOMAIN, ZENDESK_EMAIL, ZENDESK_API_TOKEN, ZENDESK_EFFORT_FIELD_ID
+Zendesk setup (14-day free trial works). Two ways to authenticate:
+
+  OAuth (new accounts: Zendesk no longer lets them create API tokens)
+    Admin Center > Apps and integrations > APIs > OAuth clients > Add OAuth client
+    (client kind: Confidential). Copy the secret shown after saving.
+    .env: ZENDESK_OAUTH_CLIENT_ID (the client's identifier), ZENDESK_OAUTH_CLIENT_SECRET
+
+  API token (older accounts; Zendesk retires these on 2027-04-30)
+    Admin Center > Apps and integrations > APIs > API tokens.
+    .env: ZENDESK_EMAIL, ZENDESK_API_TOKEN
+
+  Both: Admin Center > Objects and rules > Ticket fields > add a Number field
+  "Customer effort"; put its id in ZENDESK_EFFORT_FIELD_ID, plus ZENDESK_SUBDOMAIN.
 """
 
 from __future__ import annotations
@@ -41,15 +50,42 @@ def slack_alert(assessment: dict, ticket_url: str = "", transport: httpx.BaseTra
 # ----------------------------------------------------------------- Zendesk
 class Zendesk:
     def __init__(self, subdomain: str | None = None, email: str | None = None, token: str | None = None,
-                 effort_field_id: str | None = None, transport: httpx.BaseTransport | None = None):
+                 effort_field_id: str | None = None, transport: httpx.BaseTransport | None = None,
+                 client_id: str | None = None, client_secret: str | None = None):
         self.subdomain = subdomain or os.getenv("ZENDESK_SUBDOMAIN", "")
         email = email or os.getenv("ZENDESK_EMAIL", "")
         token = token or os.getenv("ZENDESK_API_TOKEN", "")
+        client_id = client_id or os.getenv("ZENDESK_OAUTH_CLIENT_ID", "")
+        client_secret = client_secret or os.getenv("ZENDESK_OAUTH_CLIENT_SECRET", "")
         self.effort_field_id = effort_field_id or os.getenv("ZENDESK_EFFORT_FIELD_ID", "")
-        if not (self.subdomain and email and token):
-            raise IntegrationError("Set ZENDESK_SUBDOMAIN, ZENDESK_EMAIL and ZENDESK_API_TOKEN")
-        self.http = httpx.Client(base_url=f"https://{self.subdomain}.zendesk.com/api/v2",
-                                 auth=(f"{email}/token", token), timeout=30, transport=transport)
+        if not self.subdomain:
+            raise IntegrationError("Set ZENDESK_SUBDOMAIN")
+        base = f"https://{self.subdomain}.zendesk.com"
+        if client_id and client_secret:
+            access = self._oauth_token(base, client_id, client_secret, transport)
+            self.http = httpx.Client(base_url=f"{base}/api/v2", headers={"Authorization": f"Bearer {access}"},
+                                     timeout=30, transport=transport)
+            self.auth_mode = "oauth"
+        elif email and token:
+            self.http = httpx.Client(base_url=f"{base}/api/v2", auth=(f"{email}/token", token), timeout=30, transport=transport)
+            self.auth_mode = "api_token"
+        else:
+            raise IntegrationError("Set ZENDESK_OAUTH_CLIENT_ID + ZENDESK_OAUTH_CLIENT_SECRET (or ZENDESK_EMAIL + ZENDESK_API_TOKEN)")
+
+    @staticmethod
+    def _oauth_token(base: str, client_id: str, client_secret: str, transport) -> str:
+        """Client-credentials grant: exchange the confidential client's secret for an access token."""
+        with httpx.Client(timeout=30, transport=transport) as c:
+            res = c.post(f"{base}/oauth/tokens", json={
+                "grant_type": "client_credentials", "client_id": client_id,
+                "client_secret": client_secret, "scope": "read write",
+            })
+        if res.status_code >= 400:
+            raise IntegrationError(f"Zendesk OAuth token request failed ({res.status_code}): {res.text[:300]}")
+        token = res.json().get("access_token")
+        if not token:
+            raise IntegrationError("Zendesk OAuth response had no access_token")
+        return token
 
     def _req(self, method: str, path: str, **kw) -> dict:
         res = self.http.request(method, path, **kw)

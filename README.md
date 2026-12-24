@@ -31,7 +31,7 @@ You can also use your own tickets: export them to the same JSON shape, or pull t
 python -m venv .venv && source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 cp .env.example .env                                     # add ANTHROPIC_API_KEY for real scores
-pytest                                                   # 10 tests
+pytest                                                   # 12 tests
 
 python -m triage score                                   # score all 100 tickets
 python -m triage score --labelled --runs 3               # 50 labelled tickets x 3 runs, for the test report
@@ -42,9 +42,9 @@ streamlit run dashboard.py                               # http://localhost:8501
 Without an API key everything runs on a clearly labelled **offline mock** (keyword and count rules). Its numbers are not meaningful: the report and dashboard say so. Use Claude for the real test report.
 
 ### Zendesk (14-day free trial)
-1. Admin Center → Apps and integrations → **Zendesk API**: enable token access and create a token.
+1. Admin Center → Apps and integrations → APIs → **OAuth clients** → Add OAuth client, client kind **Confidential**. Copy the secret shown after saving. (New Zendesk accounts can't create API tokens any more; older accounts can still use `ZENDESK_EMAIL` + `ZENDESK_API_TOKEN` instead.)
 2. Admin Center → Objects and rules → **Ticket fields**: add a *Number* field "Customer effort" and note its id.
-3. Fill `ZENDESK_*` in `.env`, then:
+3. Fill `ZENDESK_SUBDOMAIN`, `ZENDESK_OAUTH_CLIENT_ID`, `ZENDESK_OAUTH_CLIENT_SECRET` and `ZENDESK_EFFORT_FIELD_ID` in `.env`, then:
 ```bash
 python -m triage zendesk-push --limit 10   # loads sample tickets (tagged demo_sample) with their message history
 python -m triage zendesk-sync      # pulls them back with comments, scores, writes field + tags + internal note, alerts Slack

@@ -167,3 +167,27 @@ def test_zendesk_fetch_maps_comments():
 def test_slack_without_webhook_just_prints(capsys):
     a = {"ticket_id": 1, "effort_score": 5, "effort_reason": "bad", "rules": {}, "topic": "x", "urgency": "y", "assignee": "z"}
     assert slack_alert(a) is False and "[alert] ticket 1" in capsys.readouterr().out
+
+
+def test_zendesk_oauth_client_credentials():
+    calls = []
+
+    def handler(req):
+        calls.append((req.method, str(req.url), json.loads(req.content or b"{}"), req.headers.get("authorization")))
+        if req.url.path == "/oauth/tokens":
+            return httpx.Response(200, json={"access_token": "tok-123", "token_type": "bearer"})
+        return httpx.Response(200, json={"results": []})
+
+    zd = Zendesk("acme", client_id="helpdesk-triage-qa", client_secret="s3cret", transport=httpx.MockTransport(handler))
+    assert zd.auth_mode == "oauth"
+    zd.fetch_tickets()
+    token_call, search_call = calls
+    assert token_call[1] == "https://acme.zendesk.com/oauth/tokens"
+    assert token_call[2] == {"grant_type": "client_credentials", "client_id": "helpdesk-triage-qa", "client_secret": "s3cret", "scope": "read write"}
+    assert search_call[3] == "Bearer tok-123"
+
+
+def test_zendesk_oauth_failure_is_reported():
+    handler = lambda req: httpx.Response(401, json={"error": "invalid_client"})
+    with pytest.raises(Exception, match="OAuth token request failed \\(401\\)"):
+        Zendesk("acme", client_id="x", client_secret="y", transport=httpx.MockTransport(handler))
