@@ -4,7 +4,7 @@
     python -m triage score --labelled --runs 3     # the 50 labelled tickets, 3 runs each (for the test report)
     python -m triage eval                          # writes reports/eval_report.md
     python -m triage correct 1042 --effort 4 --reason "Customer had to chase twice"
-    python -m triage zendesk-push                  # load the sample tickets into a Zendesk trial
+    python -m triage zendesk-push --limit 10       # load sample tickets into a Zendesk trial
     python -m triage zendesk-sync                  # pull from Zendesk, score, write back, alert
 """
 
@@ -93,7 +93,8 @@ def main() -> None:
     c.add_argument("--effort", type=int, required=True, choices=range(1, 6))
     c.add_argument("--reason", required=True)
     c.add_argument("--by", default="reviewer")
-    sub.add_parser("zendesk-push")
+    zp = sub.add_parser("zendesk-push")
+    zp.add_argument("--limit", type=int, default=100, help="how many sample tickets to create")
     z = sub.add_parser("zendesk-sync")
     z.add_argument("--query", default="type:ticket tags:demo_sample")
     z.add_argument("--no-alert", action="store_true")
@@ -123,7 +124,7 @@ def main() -> None:
         print(f"Logged correction for ticket {args.ticket_id}: effort -> {args.effort}")
     elif args.cmd == "zendesk-push":
         zd = Zendesk()
-        for t in load_tickets():
+        for t in load_tickets()[: args.limit]:
             print(f"  created Zendesk ticket {zd.create_sample_ticket(t)} from sample {t['id']}")
     elif args.cmd == "zendesk-sync":
         zd = Zendesk()

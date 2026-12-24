@@ -46,7 +46,7 @@ Without an API key everything runs on a clearly labelled **offline mock** (keywo
 2. Admin Center → Objects and rules → **Ticket fields**: add a *Number* field "Customer effort" and note its id.
 3. Fill `ZENDESK_*` in `.env`, then:
 ```bash
-python -m triage zendesk-push      # loads the 100 sample tickets (tagged demo_sample) with their message history
+python -m triage zendesk-push --limit 10   # loads sample tickets (tagged demo_sample) with their message history
 python -m triage zendesk-sync      # pulls them back with comments, scores, writes field + tags + internal note, alerts Slack
 ```
 
