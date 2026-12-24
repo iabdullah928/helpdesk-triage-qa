@@ -54,17 +54,22 @@ python -m triage zendesk-sync      # pulls them back with comments, scores, writ
 Create an incoming webhook for `#support-alerts` and set `SLACK_WEBHOOK_URL`. Add `--alert` to `score` to alert on the local sample.
 
 ## Results
-_Fill in from `reports/eval_report.md` after running with Claude (`score --labelled --runs 3`, then `eval`)._
+Live run on 24 Dec 2026 with `claude-sonnet-5-6`: 50 labelled tickets x 3 runs (150 assessments), plus 100 tickets scored once.
 
 | Metric | Value |
 |---|---|
-| Effort: exact agreement with human labels | |
-| Effort: within ±1 | |
-| Weighted kappa | |
-| Same score on all 3 runs | |
-| QA rule verdicts that changed between runs | |
-| Avg cost per ticket | |
-| Avg time per ticket | |
+| Effort: exact agreement with reference labels | **78%** |
+| Effort: within ±1 | **94%** |
+| Quadratic weighted kappa | **0.855** |
+| Topic agreement | 80% |
+| Same effort score on all 3 runs | **92%** (largest spread on one ticket: 3) |
+| QA rule verdicts that changed between runs | 0.6% |
+| Avg cost per ticket | **$0.016** |
+| Avg time per ticket | 4.7 s |
+
+Zendesk (trial account, OAuth): sample tickets created with their history, then scored, with the **Customer effort** field and an internal note written back to each ticket.
+
+The reference labels come from the scenario each synthetic ticket was written from (see [Data](#data)), so treat agreement as a sanity check rather than a benchmark. Re-label a real sample by hand before quoting accuracy to a client. Every disagreement is listed in `reports/eval_report.md` for review.
 
 ## Project layout
 ```
