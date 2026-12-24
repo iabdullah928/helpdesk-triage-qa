@@ -7,6 +7,8 @@ Claude reads each support ticket **with its full history** and returns topic, ur
 ## Demo
 ▶️ **Loom:** _add link after recording_
 
+🎬 **Demo video:** [docs/demo.mp4](docs/demo.mp4) · **Case study:** [CASE_STUDY.md](CASE_STUDY.md)
+
 ![Dashboard](docs/dashboard.png)
 
 ## What it does
