@@ -1,0 +1,10 @@
+.env
+data/triage.sqlite
+reports/*.md
+!reports/.gitkeep
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.DS_Store

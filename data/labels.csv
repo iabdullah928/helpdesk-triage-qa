@@ -1,0 +1,51 @@
+ticket_id,effort,topic,labelled_by,note
+1001,4,refund,scenario design,"transfer, repeated_info, multiple_contacts"
+1002,4,billing,scenario design,"transfer, repeated_info, multiple_contacts"
+1003,3,defect,scenario design,"repeated_info, long_wait"
+1004,3,defect,scenario design,"repeated_info, long_wait"
+1005,3,account,scenario design,"repeated_info, long_wait"
+1006,2,account,scenario design,clarification
+1007,2,howto,scenario design,clarification
+1008,4,howto,scenario design,"transfer, repeated_info, multiple_contacts"
+1009,3,howto,scenario design,"repeated_info, long_wait"
+1010,3,billing,scenario design,"repeated_info, long_wait"
+1011,5,howto,scenario design,"multiple_contacts, repeated_info, transfer, unresolved"
+1012,2,howto,scenario design,clarification
+1013,3,howto,scenario design,"repeated_info, long_wait"
+1014,2,howto,scenario design,clarification
+1015,2,shipping,scenario design,clarification
+1016,2,account,scenario design,clarification
+1017,1,howto,scenario design,first-contact resolution
+1018,1,shipping,scenario design,first-contact resolution
+1019,3,defect,scenario design,"repeated_info, long_wait"
+1020,1,howto,scenario design,first-contact resolution
+1021,4,account,scenario design,"transfer, repeated_info, multiple_contacts"
+1022,1,shipping,scenario design,first-contact resolution
+1023,2,shipping,scenario design,clarification
+1024,2,shipping,scenario design,clarification
+1025,4,account,scenario design,"transfer, repeated_info, multiple_contacts"
+1026,1,account,scenario design,first-contact resolution
+1027,2,billing,scenario design,clarification
+1028,5,refund,scenario design,"multiple_contacts, repeated_info, transfer, unresolved"
+1029,1,howto,scenario design,first-contact resolution
+1030,4,howto,scenario design,"transfer, repeated_info, multiple_contacts"
+1031,1,howto,scenario design,first-contact resolution
+1032,4,refund,scenario design,"transfer, repeated_info, multiple_contacts"
+1033,2,refund,scenario design,clarification
+1034,1,howto,scenario design,first-contact resolution
+1035,4,howto,scenario design,"transfer, repeated_info, multiple_contacts"
+1036,2,billing,scenario design,clarification
+1037,2,defect,scenario design,clarification
+1038,4,shipping,scenario design,"transfer, repeated_info, multiple_contacts"
+1039,5,account,scenario design,"multiple_contacts, repeated_info, transfer, unresolved"
+1040,3,refund,scenario design,"repeated_info, long_wait"
+1041,3,shipping,scenario design,"repeated_info, long_wait"
+1042,1,account,scenario design,first-contact resolution
+1043,2,account,scenario design,clarification
+1044,5,refund,scenario design,"multiple_contacts, repeated_info, transfer, unresolved"
+1045,5,account,scenario design,"multiple_contacts, repeated_info, transfer, unresolved"
+1046,3,shipping,scenario design,"repeated_info, long_wait"
+1047,2,account,scenario design,clarification
+1048,1,account,scenario design,first-contact resolution
+1049,4,account,scenario design,"transfer, repeated_info, multiple_contacts"
+1050,1,refund,scenario design,first-contact resolution

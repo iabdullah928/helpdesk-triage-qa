@@ -1,0 +1,9 @@
+[project]
+name = "helpdesk-triage-qa"
+version = "1.0.0"
+description = "Claude scores customer effort and audits support tickets against a QA rulebook; Zendesk write-back, Slack alerts, Streamlit dashboard."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]

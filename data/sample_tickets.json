@@ -1,0 +1,4084 @@
+[
+  {
+    "id": 1097,
+    "subject": "Double charge on my card",
+    "channel": "email",
+    "created_at": "2026-10-28T14:35+00:00",
+    "status": "open",
+    "assignee": "Hina",
+    "requester": {
+      "name": "Zara Ahmed",
+      "email": "zara.ahmed@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Zara Ahmed",
+        "at": "2026-10-28T14:35+00:00",
+        "body": "I was charged twice for order BW-62545. Two payments of $64.50 on my statement."
+      },
+      {
+        "author": "agent",
+        "name": "Hina",
+        "at": "2026-10-29T11:27+00:00",
+        "body": "Thanks for your patience, I'm sorry this happened.\n\nCould you send me your order number and a screenshot of the charges?\n\nHina, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Zara Ahmed",
+        "at": "2026-10-29T16:48+00:00",
+        "body": "It's in my first message. BW-62545 (screenshot attached). Please just fix it."
+      },
+      {
+        "author": "agent",
+        "name": "Hina",
+        "at": "2026-10-30T05:12+00:00",
+        "body": "Hi Zara,\n\nI've escalated this to the relevant team, they'll be in touch.\n\nHina, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Zara Ahmed",
+        "at": "2026-11-01T07:29+00:00",
+        "body": "Nobody has been in touch. This is the third time I'm writing. I've now called as well and was told to email."
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-11-02T09:54+00:00",
+        "body": "Hi Zara,\n\nSorry for the wait. Can you confirm your order number and a screenshot of the charges so I can check?\n\nSara, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Zara Ahmed",
+        "at": "2026-11-02T12:07+00:00",
+        "body": "Unbelievable. BW-62545 (screenshot attached). For the FOURTH time. If this isn't fixed today I'm disputing the charge and leaving a review."
+      }
+    ]
+  },
+  {
+    "id": 1093,
+    "subject": "Refund not received",
+    "channel": "web_form",
+    "created_at": "2026-10-29T05:15+00:00",
+    "status": "solved",
+    "assignee": "Sara",
+    "requester": {
+      "name": "Liam Walsh",
+      "email": "liam.walsh@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Liam Walsh",
+        "at": "2026-10-29T05:15+00:00",
+        "body": "I'd like to know the status of my refund for order BW-55343. The courier shows you received it."
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-10-29T08:16+00:00",
+        "body": "Hi Liam,\n\nThanks for reaching out, and sorry for the trouble.\n\nYour refund of $89.99 for BW-55343 was processed today. Card refunds take 3-5 business days to appear; the reference is RF-BW-55343.\n\nLet me know if there's anything else I can do.\n\nSara, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Liam Walsh",
+        "at": "2026-10-29T09:25+00:00",
+        "body": "Perfect, thank you!"
+      }
+    ]
+  },
+  {
+    "id": 1070,
+    "subject": "How to use a discount code",
+    "channel": "email",
+    "created_at": "2026-10-29T11:33+00:00",
+    "status": "solved",
+    "assignee": "Bilal",
+    "requester": {
+      "name": "Priya Raman",
+      "email": "priya.raman@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Priya Raman",
+        "at": "2026-10-29T11:33+00:00",
+        "body": "How do I change the delivery address on order BW-90180? I'm moving this week."
+      },
+      {
+        "author": "agent",
+        "name": "Bilal",
+        "at": "2026-10-29T12:42+00:00",
+        "body": "Can you confirm the delivery postcode on the order?\n\nBilal, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Priya Raman",
+        "at": "2026-10-29T14:01+00:00",
+        "body": "Sure, it's 75201."
+      },
+      {
+        "author": "agent",
+        "name": "Bilal",
+        "at": "2026-10-29T14:39+00:00",
+        "body": "Done: I've updated the address on BW-90180. For future orders you can change it under Account > Orders > Edit address until the order ships.\n\nBilal, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1023,
+    "subject": "Order hasn't arrived",
+    "channel": "email",
+    "created_at": "2026-10-30T14:26+00:00",
+    "status": "solved",
+    "assignee": "Bilal",
+    "requester": {
+      "name": "Hamza Ali",
+      "email": "hamza.ali@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Hamza Ali",
+        "at": "2026-10-30T14:26+00:00",
+        "body": "My order BW-70602 was supposed to arrive yesterday. Can you tell me where it is?"
+      },
+      {
+        "author": "agent",
+        "name": "Bilal",
+        "at": "2026-10-30T15:18+00:00",
+        "body": "Hi Hamza,\n\nCan you confirm the delivery postcode on the order?\n\nBilal, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Hamza Ali",
+        "at": "2026-10-30T16:15+00:00",
+        "body": "It's the one from the order I mentioned."
+      },
+      {
+        "author": "agent",
+        "name": "Bilal",
+        "at": "2026-10-30T17:46+00:00",
+        "body": "I've checked with the courier: your parcel was held at the local depot. It's been released and will be delivered tomorrow before 6pm. Here's the updated tracking link: track.brightway.test/BW-70602\n\nBilal, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1024,
+    "subject": "Tracking not updating",
+    "channel": "chat",
+    "created_at": "2026-10-31T13:08+00:00",
+    "status": "solved",
+    "assignee": "Bilal",
+    "requester": {
+      "name": "Fatima Noor",
+      "email": "fatima.noor@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Fatima Noor",
+        "at": "2026-10-31T13:08+00:00",
+        "body": "Hi, I ordered a stand mixer on Oct 20 (order BW-92540) and it still hasn't arrived. Tracking hasn't moved in 4 days."
+      },
+      {
+        "author": "agent",
+        "name": "Bilal",
+        "at": "2026-10-31T14:04+00:00",
+        "body": "Thanks for reaching out, and sorry for the trouble.\n\nCan you confirm the delivery postcode on the order?\n\nBilal, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Fatima Noor",
+        "at": "2026-10-31T16:36+00:00",
+        "body": "It's the one from the order I mentioned."
+      },
+      {
+        "author": "agent",
+        "name": "Bilal",
+        "at": "2026-10-31T19:18+00:00",
+        "body": "I've checked with the courier: your parcel was held at the local depot. It's been released and will be delivered tomorrow before 6pm. Here's the updated tracking link: track.brightway.test/BW-92540\n\nBilal, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1021,
+    "subject": "Can't log in",
+    "channel": "chat",
+    "created_at": "2026-10-31T16:03+00:00",
+    "status": "solved",
+    "assignee": "Danish",
+    "requester": {
+      "name": "Priya Raman",
+      "email": "priya.raman@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Priya Raman",
+        "at": "2026-10-31T16:03+00:00",
+        "body": "I can't log in. The password reset email never arrives. My email is priya.raman@mail.test."
+      },
+      {
+        "author": "agent",
+        "name": "Danish",
+        "at": "2026-11-01T07:44+00:00",
+        "body": "Hi Priya,\n\nI'm sorry about this, I understand how frustrating it is.\n\nI'm going to pass this to our specialist team who handle this.\n\nDanish, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Priya Raman",
+        "at": "2026-11-03T14:19+00:00",
+        "body": "Any update? It's been two days."
+      },
+      {
+        "author": "agent",
+        "name": "Bilal",
+        "at": "2026-11-03T20:51+00:00",
+        "body": "Hi Priya,\n\nI've picked this up from my colleague. Could you please give me the email address on your account?\n\nBilal, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Priya Raman",
+        "at": "2026-11-04T00:53+00:00",
+        "body": "I already gave this in my first message. priya.raman@mail.test. This is really frustrating."
+      },
+      {
+        "author": "agent",
+        "name": "Bilal",
+        "at": "2026-11-04T08:43+00:00",
+        "body": "I've unlocked your account and sent a fresh reset link to priya.raman@mail.test; it's valid for 24 hours. If it's not in your inbox, please check spam for 'Brightway Home'.\n\nBilal, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1014,
+    "subject": "How to use a discount code",
+    "channel": "email",
+    "created_at": "2026-10-31T18:37+00:00",
+    "status": "solved",
+    "assignee": "Hina",
+    "requester": {
+      "name": "Emily Chen",
+      "email": "emily.chen@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Emily Chen",
+        "at": "2026-10-31T18:37+00:00",
+        "body": "My discount code WINTER15 isn't working at checkout. What am I doing wrong?"
+      },
+      {
+        "author": "agent",
+        "name": "Hina",
+        "at": "2026-10-31T20:36+00:00",
+        "body": "Hi Emily,\n\nThanks for reaching out, and sorry for the trouble.\n\nCan you confirm the delivery postcode on the order?\n\nHina, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Emily Chen",
+        "at": "2026-10-31T22:21+00:00",
+        "body": "Sure, it's 75201."
+      },
+      {
+        "author": "agent",
+        "name": "Hina",
+        "at": "2026-11-01T00:46+00:00",
+        "body": "Hi Emily,\n\nDone: I've updated the address on BW-55878. For future orders you can change it under Account > Orders > Edit address until the order ships.\n\nLet me know if there's anything else I can do.\n\nHina, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1022,
+    "subject": "Order hasn't arrived",
+    "channel": "chat",
+    "created_at": "2026-11-01T04:08+00:00",
+    "status": "solved",
+    "assignee": "Danish",
+    "requester": {
+      "name": "Sana Iqbal",
+      "email": "sana.iqbal@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Sana Iqbal",
+        "at": "2026-11-01T04:08+00:00",
+        "body": "Hi, I ordered a stand mixer on Oct 20 (order BW-73739) and it still hasn't arrived. Tracking hasn't moved in 4 days."
+      },
+      {
+        "author": "agent",
+        "name": "Danish",
+        "at": "2026-11-01T11:38+00:00",
+        "body": "Hi Sana,\n\nI'm sorry about this, I understand how frustrating it is.\n\nI've checked with the courier: your parcel was held at the local depot. It's been released and will be delivered tomorrow before 6pm. Here's the updated tracking link: track.brightway.test/BW-73739\n\nDanish, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Sana Iqbal",
+        "at": "2026-11-01T14:10+00:00",
+        "body": "Perfect, thank you!"
+      }
+    ]
+  },
+  {
+    "id": 1067,
+    "subject": "Refund not received",
+    "channel": "chat",
+    "created_at": "2026-11-01T20:52+00:00",
+    "status": "solved",
+    "assignee": "Sara",
+    "requester": {
+      "name": "Daniel Kim",
+      "email": "daniel.kim@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Daniel Kim",
+        "at": "2026-11-01T20:52+00:00",
+        "body": "Hello, you confirmed my return for BW-45637 on the 3rd but the money isn't back on my card."
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-11-01T22:28+00:00",
+        "body": "Hi Daniel,\n\nThanks for your patience, I'm sorry this happened.\n\nCould you confirm which item this is about?\n\nSara, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Daniel Kim",
+        "at": "2026-11-02T00:48+00:00",
+        "body": "It's the one from the order I mentioned."
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-11-02T03:31+00:00",
+        "body": "Hi Daniel,\n\nYour refund of $89.99 for BW-45637 was processed today. Card refunds take 3-5 business days to appear; the reference is RF-BW-45637.\n\nSara, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1060,
+    "subject": "How do I change my delivery address?",
+    "channel": "email",
+    "created_at": "2026-11-01T23:16+00:00",
+    "status": "solved",
+    "assignee": "Omar",
+    "requester": {
+      "name": "Zara Ahmed",
+      "email": "zara.ahmed@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Zara Ahmed",
+        "at": "2026-11-01T23:16+00:00",
+        "body": "My discount code WINTER15 isn't working at checkout. What am I doing wrong?"
+      },
+      {
+        "author": "agent",
+        "name": "Omar",
+        "at": "2026-11-02T01:01+00:00",
+        "body": "Hi Zara,\n\nThanks for reaching out, and sorry for the trouble.\n\nDone: I've updated the address on BW-51863. For future orders you can change it under Account > Orders > Edit address until the order ships.\n\nIs there anything else I can help with?\n\nOmar, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Zara Ahmed",
+        "at": "2026-11-02T04:39+00:00",
+        "body": "Great, thanks for the quick help."
+      }
+    ]
+  },
+  {
+    "id": 1072,
+    "subject": "Item arrived damaged",
+    "channel": "web_form",
+    "created_at": "2026-11-02T20:25+00:00",
+    "status": "solved",
+    "assignee": "Bilal",
+    "requester": {
+      "name": "Carlos Mendes",
+      "email": "carlos.mendes@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Carlos Mendes",
+        "at": "2026-11-02T20:25+00:00",
+        "body": "The vacuum from BW-46726 stopped charging after 10 days."
+      },
+      {
+        "author": "agent",
+        "name": "Bilal",
+        "at": "2026-11-02T21:06+00:00",
+        "body": "Hi Carlos,\n\nThanks for your patience, I'm sorry this happened.\n\nSorry about that. I've arranged a free replacement for BW-46726, shipping today, and a prepaid return label for the faulty unit is in your inbox.\n\nBilal, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Carlos Mendes",
+        "at": "2026-11-03T00:26+00:00",
+        "body": "Perfect, thank you!"
+      }
+    ]
+  },
+  {
+    "id": 1058,
+    "subject": "How do I change my delivery address?",
+    "channel": "email",
+    "created_at": "2026-11-03T02:29+00:00",
+    "status": "open",
+    "assignee": "Danish",
+    "requester": {
+      "name": "Carlos Mendes",
+      "email": "carlos.mendes@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Carlos Mendes",
+        "at": "2026-11-03T02:29+00:00",
+        "body": "My discount code WINTER15 isn't working at checkout. What am I doing wrong?"
+      },
+      {
+        "author": "agent",
+        "name": "Danish",
+        "at": "2026-11-04T06:19+00:00",
+        "body": "Hi Carlos,\n\nI'm sorry about this, I understand how frustrating it is.\n\nCould you send me your order number?\n\nDanish, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Carlos Mendes",
+        "at": "2026-11-04T08:19+00:00",
+        "body": "It's in my first message. BW-43007. Please just fix it."
+      },
+      {
+        "author": "agent",
+        "name": "Danish",
+        "at": "2026-11-05T07:34+00:00",
+        "body": "I've escalated this to the relevant team, they'll be in touch.\n\nDanish, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Carlos Mendes",
+        "at": "2026-11-07T09:27+00:00",
+        "body": "Nobody has been in touch. This is the third time I'm writing. I've now called as well and was told to email."
+      },
+      {
+        "author": "agent",
+        "name": "Bilal",
+        "at": "2026-11-08T02:32+00:00",
+        "body": "Sorry for the wait. Can you confirm your order number so I can check?\n\nBilal, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Carlos Mendes",
+        "at": "2026-11-08T04:57+00:00",
+        "body": "Unbelievable. BW-43007. For the FOURTH time. If this isn't fixed today I'm disputing the charge and leaving a review."
+      }
+    ]
+  },
+  {
+    "id": 1044,
+    "subject": "Refund for returned item",
+    "channel": "email",
+    "created_at": "2026-11-03T14:51+00:00",
+    "status": "open",
+    "assignee": "Hina",
+    "requester": {
+      "name": "Emily Chen",
+      "email": "emily.chen@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Emily Chen",
+        "at": "2026-11-03T14:51+00:00",
+        "body": "I returned the air fryer from order BW-93832 two weeks ago and still have no refund."
+      },
+      {
+        "author": "agent",
+        "name": "Hina",
+        "at": "2026-11-04T03:55+00:00",
+        "body": "Hi Emily,\n\nThanks for your patience, I'm sorry this happened.\n\nCould you send me your order number and the last 4 digits of the card?\n\nHina, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Emily Chen",
+        "at": "2026-11-04T07:19+00:00",
+        "body": "It's in my first message. BW-93832, card ending 4417. Please just fix it."
+      },
+      {
+        "author": "agent",
+        "name": "Hina",
+        "at": "2026-11-05T12:20+00:00",
+        "body": "Hi Emily,\n\nI've escalated this to the relevant team, they'll be in touch.\n\nHina, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Emily Chen",
+        "at": "2026-11-08T07:06+00:00",
+        "body": "Nobody has been in touch. This is the third time I'm writing. I've now called as well and was told to email."
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-11-08T20:52+00:00",
+        "body": "Hi Emily,\n\nSorry for the wait. Can you confirm your order number and the last 4 digits of the card so I can check?\n\nSara, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Emily Chen",
+        "at": "2026-11-08T22:26+00:00",
+        "body": "Unbelievable. BW-93832, card ending 4417. For the FOURTH time. If this isn't fixed today I'm disputing the charge and leaving a review."
+      }
+    ]
+  },
+  {
+    "id": 1079,
+    "subject": "Product stopped working",
+    "channel": "email",
+    "created_at": "2026-11-04T02:29+00:00",
+    "status": "solved",
+    "assignee": "Sara",
+    "requester": {
+      "name": "Lucas Martin",
+      "email": "lucas.martin@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Lucas Martin",
+        "at": "2026-11-04T02:29+00:00",
+        "body": "My blender (order BW-59246) arrived with a cracked jug. Photo attached."
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-11-04T19:17+00:00",
+        "body": "Hi Lucas,\n\nThanks for reaching out, and sorry for the trouble.\n\nTo look into this, could you send me your order number and a photo of the damage?\n\nSara, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Lucas Martin",
+        "at": "2026-11-04T23:27+00:00",
+        "body": "I already put that in my first message. Here it is again: BW-59246 (photo attached)."
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-11-05T13:47+00:00",
+        "body": "Hi Lucas,\n\nSorry about that. I've arranged a free replacement for BW-59246, shipping today, and a prepaid return label for the faulty unit is in your inbox.\n\nSara, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1048,
+    "subject": "Can't log in",
+    "channel": "email",
+    "created_at": "2026-11-05T05:25+00:00",
+    "status": "solved",
+    "assignee": "Hina",
+    "requester": {
+      "name": "Daniel Kim",
+      "email": "daniel.kim@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Daniel Kim",
+        "at": "2026-11-05T05:25+00:00",
+        "body": "I can't log in. The password reset email never arrives. My email is daniel.kim@mail.test."
+      },
+      {
+        "author": "agent",
+        "name": "Hina",
+        "at": "2026-11-05T05:53+00:00",
+        "body": "Hi Daniel,\n\nThanks for reaching out, and sorry for the trouble.\n\nI've unlocked your account and sent a fresh reset link to daniel.kim@mail.test; it's valid for 24 hours. If it's not in your inbox, please check spam for 'Brightway Home'.\n\nLet me know if there's anything else I can do.\n\nHina, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Daniel Kim",
+        "at": "2026-11-05T06:53+00:00",
+        "body": "Thanks, that's sorted."
+      }
+    ]
+  },
+  {
+    "id": 1081,
+    "subject": "Refund not received",
+    "channel": "email",
+    "created_at": "2026-11-05T10:19+00:00",
+    "status": "solved",
+    "assignee": "Danish",
+    "requester": {
+      "name": "Priya Raman",
+      "email": "priya.raman@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Priya Raman",
+        "at": "2026-11-05T10:19+00:00",
+        "body": "I returned the air fryer from order BW-77189 two weeks ago and still have no refund."
+      },
+      {
+        "author": "agent",
+        "name": "Danish",
+        "at": "2026-11-06T02:13+00:00",
+        "body": "Your refund of $89.99 for BW-77189 was processed today. Card refunds take 3-5 business days to appear; the reference is RF-BW-77189.\n\nLet me know if there's anything else I can do.\n\nDanish, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Priya Raman",
+        "at": "2026-11-06T05:04+00:00",
+        "body": "Thanks, that's sorted."
+      }
+    ]
+  },
+  {
+    "id": 1062,
+    "subject": "Refund for returned item",
+    "channel": "email",
+    "created_at": "2026-11-05T13:59+00:00",
+    "status": "solved",
+    "assignee": "Hina",
+    "requester": {
+      "name": "Sana Iqbal",
+      "email": "sana.iqbal@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Sana Iqbal",
+        "at": "2026-11-05T13:59+00:00",
+        "body": "Hello, you confirmed my return for BW-70253 on the 3rd but the money isn't back on my card."
+      },
+      {
+        "author": "agent",
+        "name": "Hina",
+        "at": "2026-11-05T14:17+00:00",
+        "body": "Hi Sana,\n\nThanks for your patience, I'm sorry this happened.\n\nI'm going to pass this to our specialist team who handle this.\n\nHina, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Sana Iqbal",
+        "at": "2026-11-07T20:51+00:00",
+        "body": "Any update? It's been two days."
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-11-08T05:20+00:00",
+        "body": "Hi Sana,\n\nI've picked this up from my colleague. Could you please give me your order number and the last 4 digits of the card?\n\nSara, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Sana Iqbal",
+        "at": "2026-11-08T08:24+00:00",
+        "body": "I already gave this in my first message. BW-70253, card ending 4417. This is really frustrating."
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-11-08T23:39+00:00",
+        "body": "Hi Sana,\n\nYour refund of $89.99 for BW-70253 was processed today. Card refunds take 3-5 business days to appear; the reference is RF-BW-70253.\n\nSara, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1002,
+    "subject": "Charged twice",
+    "channel": "web_form",
+    "created_at": "2026-11-07T01:28+00:00",
+    "status": "solved",
+    "assignee": "Hina",
+    "requester": {
+      "name": "Sana Iqbal",
+      "email": "sana.iqbal@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Sana Iqbal",
+        "at": "2026-11-07T01:28+00:00",
+        "body": "I was charged twice for order BW-61558. Two payments of $64.50 on my statement."
+      },
+      {
+        "author": "agent",
+        "name": "Hina",
+        "at": "2026-11-07T02:26+00:00",
+        "body": "Hi Sana,\n\nThanks for reaching out, and sorry for the trouble.\n\nI'm going to pass this to our specialist team who handle this.\n\nHina, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Sana Iqbal",
+        "at": "2026-11-08T18:41+00:00",
+        "body": "Any update? It's been two days."
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-11-09T00:51+00:00",
+        "body": "Hi Sana,\n\nI've picked this up from my colleague. Could you please give me your order number and a screenshot of the charges?\n\nSara, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Sana Iqbal",
+        "at": "2026-11-09T05:41+00:00",
+        "body": "I already gave this in my first message. BW-61558 (screenshot attached). This is really frustrating."
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-11-09T13:26+00:00",
+        "body": "Hi Sana,\n\nYou're right: the second charge on BW-61558 was a duplicate authorisation. I've voided it, so it will drop off your statement within 2 business days.\n\nLet me know if there's anything else I can do.\n\nSara, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1015,
+    "subject": "Order hasn't arrived",
+    "channel": "web_form",
+    "created_at": "2026-11-07T08:08+00:00",
+    "status": "solved",
+    "assignee": "Sara",
+    "requester": {
+      "name": "James Carter",
+      "email": "james.carter@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "James Carter",
+        "at": "2026-11-07T08:08+00:00",
+        "body": "Hi, I ordered a stand mixer on Oct 28 (order BW-51330) and it still hasn't arrived. Tracking hasn't moved in 4 days."
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-11-07T10:42+00:00",
+        "body": "Thanks for your patience, I'm sorry this happened.\n\nCan you confirm the delivery postcode on the order?\n\nSara, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "James Carter",
+        "at": "2026-11-07T13:06+00:00",
+        "body": "It's the one from the order I mentioned."
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-11-07T15:00+00:00",
+        "body": "Hi James,\n\nI've checked with the courier: your parcel was held at the local depot. It's been released and will be delivered tomorrow before 6pm. Here's the updated tracking link: track.brightway.test/BW-51330\n\nHappy to help with anything else.\n\nSara, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1057,
+    "subject": "How to use a discount code",
+    "channel": "chat",
+    "created_at": "2026-11-07T12:44+00:00",
+    "status": "solved",
+    "assignee": "Sara",
+    "requester": {
+      "name": "Lucas Martin",
+      "email": "lucas.martin@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Lucas Martin",
+        "at": "2026-11-07T12:44+00:00",
+        "body": "How do I change the delivery address on order BW-48039? I'm moving this week."
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-11-07T19:33+00:00",
+        "body": "Hi Lucas,\n\nI'm sorry about this, I understand how frustrating it is.\n\nTo look into this, could you send me your order number?\n\nSara, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Lucas Martin",
+        "at": "2026-11-07T23:00+00:00",
+        "body": "I already put that in my first message. Here it is again: BW-48039."
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-11-08T09:11+00:00",
+        "body": "Hi Lucas,\n\nDone: I've updated the address on BW-48039. For future orders you can change it under Account > Orders > Edit address until the order ships.\n\nIs there anything else I can help with?\n\nSara, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1020,
+    "subject": "How to use a discount code",
+    "channel": "chat",
+    "created_at": "2026-11-08T03:06+00:00",
+    "status": "solved",
+    "assignee": "Bilal",
+    "requester": {
+      "name": "Usman Tariq",
+      "email": "usman.tariq@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Usman Tariq",
+        "at": "2026-11-08T03:06+00:00",
+        "body": "How do I change the delivery address on order BW-60701? I'm moving this week."
+      },
+      {
+        "author": "agent",
+        "name": "Bilal",
+        "at": "2026-11-08T04:28+00:00",
+        "body": "Done: I've updated the address on BW-60701. For future orders you can change it under Account > Orders > Edit address until the order ships.\n\nIs there anything else I can help with?\n\nBilal, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Usman Tariq",
+        "at": "2026-11-08T07:30+00:00",
+        "body": "Perfect, thank you!"
+      }
+    ]
+  },
+  {
+    "id": 1094,
+    "subject": "Double charge on my card",
+    "channel": "email",
+    "created_at": "2026-11-09T02:56+00:00",
+    "status": "solved",
+    "assignee": "Sara",
+    "requester": {
+      "name": "Emily Chen",
+      "email": "emily.chen@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Emily Chen",
+        "at": "2026-11-09T02:56+00:00",
+        "body": "I was charged twice for order BW-75148. Two payments of $64.50 on my statement."
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-11-09T06:02+00:00",
+        "body": "Thanks for reaching out, and sorry for the trouble.\n\nYou're right: the second charge on BW-75148 was a duplicate authorisation. I've voided it, so it will drop off your statement within 2 business days.\n\nLet me know if there's anything else I can do.\n\nSara, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Emily Chen",
+        "at": "2026-11-09T06:47+00:00",
+        "body": "Perfect, thank you!"
+      }
+    ]
+  },
+  {
+    "id": 1078,
+    "subject": "Refund not received",
+    "channel": "email",
+    "created_at": "2026-11-09T12:45+00:00",
+    "status": "solved",
+    "assignee": "Omar",
+    "requester": {
+      "name": "Ethan Moore",
+      "email": "ethan.moore@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Ethan Moore",
+        "at": "2026-11-09T12:45+00:00",
+        "body": "I'd like to know the status of my refund for order BW-40060. The courier shows you received it."
+      },
+      {
+        "author": "agent",
+        "name": "Omar",
+        "at": "2026-11-09T13:16+00:00",
+        "body": "Hi Ethan,\n\nThanks for your patience, I'm sorry this happened.\n\nI'm going to pass this to our specialist team who handle this.\n\nOmar, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Ethan Moore",
+        "at": "2026-11-11T06:32+00:00",
+        "body": "Any update? It's been two days."
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-11-11T10:15+00:00",
+        "body": "Hi Ethan,\n\nI've picked this up from my colleague. Could you please give me your order number and the last 4 digits of the card?\n\nSara, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Ethan Moore",
+        "at": "2026-11-11T11:20+00:00",
+        "body": "I already gave this in my first message. BW-40060, card ending 4417. This is really frustrating."
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-11-12T02:38+00:00",
+        "body": "Your refund of $89.99 for BW-40060 was processed today. Card refunds take 3-5 business days to appear; the reference is RF-BW-40060.\n\nLet me know if there's anything else I can do.\n\nSara, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1027,
+    "subject": "Charged twice",
+    "channel": "chat",
+    "created_at": "2026-11-09T13:17+00:00",
+    "status": "solved",
+    "assignee": "Bilal",
+    "requester": {
+      "name": "Nadia Hussain",
+      "email": "nadia.hussain@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Nadia Hussain",
+        "at": "2026-11-09T13:17+00:00",
+        "body": "I was charged $120 but my order BW-75421 total was $95."
+      },
+      {
+        "author": "agent",
+        "name": "Bilal",
+        "at": "2026-11-09T14:45+00:00",
+        "body": "Could you confirm which item this is about?\n\nBilal, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Nadia Hussain",
+        "at": "2026-11-09T16:37+00:00",
+        "body": "It's the one from the order I mentioned."
+      },
+      {
+        "author": "agent",
+        "name": "Bilal",
+        "at": "2026-11-09T18:05+00:00",
+        "body": "You're right: the second charge on BW-75421 was a duplicate authorisation. I've voided it, so it will drop off your statement within 2 business days.\n\nBilal, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1076,
+    "subject": "How to use a discount code",
+    "channel": "email",
+    "created_at": "2026-11-09T17:42+00:00",
+    "status": "solved",
+    "assignee": "Omar",
+    "requester": {
+      "name": "Mariam Javed",
+      "email": "mariam.javed@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Mariam Javed",
+        "at": "2026-11-09T17:42+00:00",
+        "body": "My discount code WINTER15 isn't working at checkout. What am I doing wrong?"
+      },
+      {
+        "author": "agent",
+        "name": "Omar",
+        "at": "2026-11-09T20:35+00:00",
+        "body": "Hi Mariam,\n\nThanks for reaching out, and sorry for the trouble.\n\nDone: I've updated the address on BW-65192. For future orders you can change it under Account > Orders > Edit address until the order ships.\n\nHappy to help with anything else.\n\nOmar, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Mariam Javed",
+        "at": "2026-11-09T22:31+00:00",
+        "body": "Thanks, that's sorted."
+      }
+    ]
+  },
+  {
+    "id": 1005,
+    "subject": "Can't log in",
+    "channel": "email",
+    "created_at": "2026-11-10T03:20+00:00",
+    "status": "solved",
+    "assignee": "Omar",
+    "requester": {
+      "name": "James Carter",
+      "email": "james.carter@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "James Carter",
+        "at": "2026-11-10T03:20+00:00",
+        "body": "Reset link says 'expired' every time I click it. Account email james.carter@mail.test."
+      },
+      {
+        "author": "agent",
+        "name": "Omar",
+        "at": "2026-11-10T12:28+00:00",
+        "body": "Hi James,\n\nI'm sorry about this, I understand how frustrating it is.\n\nTo look into this, could you send me the email address on your account?\n\nOmar, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "James Carter",
+        "at": "2026-11-10T17:10+00:00",
+        "body": "I already put that in my first message. Here it is again: james.carter@mail.test."
+      },
+      {
+        "author": "agent",
+        "name": "Omar",
+        "at": "2026-11-11T05:21+00:00",
+        "body": "Hi James,\n\nI've unlocked your account and sent a fresh reset link to james.carter@mail.test; it's valid for 24 hours. If it's not in your inbox, please check spam for 'Brightway Home'.\n\nHappy to help with anything else.\n\nOmar, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1087,
+    "subject": "Tracking not updating",
+    "channel": "email",
+    "created_at": "2026-11-10T05:45+00:00",
+    "status": "solved",
+    "assignee": "Danish",
+    "requester": {
+      "name": "Noah Fischer",
+      "email": "noah.fischer@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Noah Fischer",
+        "at": "2026-11-10T05:45+00:00",
+        "body": "Hi, I ordered a stand mixer on Oct 29 (order BW-44125) and it still hasn't arrived. Tracking hasn't moved in 4 days."
+      },
+      {
+        "author": "agent",
+        "name": "Danish",
+        "at": "2026-11-10T10:55+00:00",
+        "body": "Hi Noah,\n\nI've checked with the courier: your parcel was held at the local depot. It's been released and will be delivered tomorrow before 6pm. Here's the updated tracking link: track.brightway.test/BW-44125\n\nIs there anything else I can help with?\n\nDanish, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Noah Fischer",
+        "at": "2026-11-10T13:09+00:00",
+        "body": "Thanks, that's sorted."
+      }
+    ]
+  },
+  {
+    "id": 1077,
+    "subject": "Password reset not working",
+    "channel": "email",
+    "created_at": "2026-11-10T12:32+00:00",
+    "status": "solved",
+    "assignee": "Sara",
+    "requester": {
+      "name": "Hamza Ali",
+      "email": "hamza.ali@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Hamza Ali",
+        "at": "2026-11-10T12:32+00:00",
+        "body": "I can't log in. The password reset email never arrives. My email is hamza.ali@mail.test."
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-11-10T13:09+00:00",
+        "body": "Hi Hamza,\n\nI'm sorry about this, I understand how frustrating it is.\n\nI've unlocked your account and sent a fresh reset link to hamza.ali@mail.test; it's valid for 24 hours. If it's not in your inbox, please check spam for 'Brightway Home'.\n\nSara, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Hamza Ali",
+        "at": "2026-11-10T15:46+00:00",
+        "body": "Perfect, thank you!"
+      }
+    ]
+  },
+  {
+    "id": 1061,
+    "subject": "How to use a discount code",
+    "channel": "email",
+    "created_at": "2026-11-10T13:25+00:00",
+    "status": "solved",
+    "assignee": "Hina",
+    "requester": {
+      "name": "Daniel Kim",
+      "email": "daniel.kim@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Daniel Kim",
+        "at": "2026-11-10T13:25+00:00",
+        "body": "How do I change the delivery address on order BW-44997? I'm moving this week."
+      },
+      {
+        "author": "agent",
+        "name": "Hina",
+        "at": "2026-11-10T15:16+00:00",
+        "body": "Hi Daniel,\n\nThanks for your patience, I'm sorry this happened.\n\nCould you confirm which item this is about?\n\nHina, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Daniel Kim",
+        "at": "2026-11-10T16:50+00:00",
+        "body": "Sure, it's 75201."
+      },
+      {
+        "author": "agent",
+        "name": "Hina",
+        "at": "2026-11-10T17:57+00:00",
+        "body": "Hi Daniel,\n\nDone: I've updated the address on BW-44997. For future orders you can change it under Account > Orders > Edit address until the order ships.\n\nIs there anything else I can help with?\n\nHina, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1034,
+    "subject": "How do I change my delivery address?",
+    "channel": "email",
+    "created_at": "2026-11-11T07:58+00:00",
+    "status": "solved",
+    "assignee": "Omar",
+    "requester": {
+      "name": "Sofia Rossi",
+      "email": "sofia.rossi@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Sofia Rossi",
+        "at": "2026-11-11T07:58+00:00",
+        "body": "My discount code WINTER15 isn't working at checkout. What am I doing wrong?"
+      },
+      {
+        "author": "agent",
+        "name": "Omar",
+        "at": "2026-11-11T09:55+00:00",
+        "body": "Hi Sofia,\n\nThanks for your patience, I'm sorry this happened.\n\nDone: I've updated the address on BW-82847. For future orders you can change it under Account > Orders > Edit address until the order ships.\n\nHappy to help with anything else.\n\nOmar, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Sofia Rossi",
+        "at": "2026-11-11T11:27+00:00",
+        "body": "Great, thanks for the quick help."
+      }
+    ]
+  },
+  {
+    "id": 1009,
+    "subject": "How to use a discount code",
+    "channel": "email",
+    "created_at": "2026-11-11T21:21+00:00",
+    "status": "solved",
+    "assignee": "Danish",
+    "requester": {
+      "name": "Emily Chen",
+      "email": "emily.chen@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Emily Chen",
+        "at": "2026-11-11T21:21+00:00",
+        "body": "My discount code WINTER15 isn't working at checkout. What am I doing wrong?"
+      },
+      {
+        "author": "agent",
+        "name": "Danish",
+        "at": "2026-11-13T01:45+00:00",
+        "body": "Hi Emily,\n\nThanks for reaching out, and sorry for the trouble.\n\nTo look into this, could you send me your order number?\n\nDanish, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Emily Chen",
+        "at": "2026-11-13T07:45+00:00",
+        "body": "I already put that in my first message. Here it is again: BW-73973."
+      },
+      {
+        "author": "agent",
+        "name": "Danish",
+        "at": "2026-11-14T00:04+00:00",
+        "body": "Hi Emily,\n\nDone: I've updated the address on BW-73973. For future orders you can change it under Account > Orders > Edit address until the order ships.\n\nIs there anything else I can help with?\n\nDanish, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1053,
+    "subject": "How do I change my delivery address?",
+    "channel": "email",
+    "created_at": "2026-11-12T06:05+00:00",
+    "status": "solved",
+    "assignee": "Sara",
+    "requester": {
+      "name": "Sana Iqbal",
+      "email": "sana.iqbal@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Sana Iqbal",
+        "at": "2026-11-12T06:05+00:00",
+        "body": "My discount code WINTER15 isn't working at checkout. What am I doing wrong?"
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-11-12T07:04+00:00",
+        "body": "Hi Sana,\n\nI'm sorry about this, I understand how frustrating it is.\n\nCould you confirm which item this is about?\n\nSara, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Sana Iqbal",
+        "at": "2026-11-12T08:24+00:00",
+        "body": "It's the one from the order I mentioned."
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-11-12T09:02+00:00",
+        "body": "Hi Sana,\n\nDone: I've updated the address on BW-78790. For future orders you can change it under Account > Orders > Edit address until the order ships.\n\nLet me know if there's anything else I can do.\n\nSara, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1035,
+    "subject": "How to use a discount code",
+    "channel": "chat",
+    "created_at": "2026-11-12T09:23+00:00",
+    "status": "solved",
+    "assignee": "Danish",
+    "requester": {
+      "name": "Fatima Noor",
+      "email": "fatima.noor@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Fatima Noor",
+        "at": "2026-11-12T09:23+00:00",
+        "body": "Does the 2-year warranty cover the coffee machine from order BW-85554 if I bought it on sale?"
+      },
+      {
+        "author": "agent",
+        "name": "Danish",
+        "at": "2026-11-12T22:48+00:00",
+        "body": "Hi Fatima,\n\nI'm going to pass this to our specialist team who handle this.\n\nDanish, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Fatima Noor",
+        "at": "2026-11-14T18:18+00:00",
+        "body": "Any update? It's been two days."
+      },
+      {
+        "author": "agent",
+        "name": "Bilal",
+        "at": "2026-11-14T22:07+00:00",
+        "body": "I've picked this up from my colleague. Could you please give me your order number?\n\nBilal, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Fatima Noor",
+        "at": "2026-11-15T01:57+00:00",
+        "body": "I already gave this in my first message. BW-85554. This is really frustrating."
+      },
+      {
+        "author": "agent",
+        "name": "Bilal",
+        "at": "2026-11-15T21:03+00:00",
+        "body": "Done: I've updated the address on BW-85554. For future orders you can change it under Account > Orders > Edit address until the order ships.\n\nBilal, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1016,
+    "subject": "Password reset not working",
+    "channel": "email",
+    "created_at": "2026-11-12T11:26+00:00",
+    "status": "solved",
+    "assignee": "Danish",
+    "requester": {
+      "name": "Emily Chen",
+      "email": "emily.chen@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Emily Chen",
+        "at": "2026-11-12T11:26+00:00",
+        "body": "Reset link says 'expired' every time I click it. Account email emily.chen@mail.test."
+      },
+      {
+        "author": "agent",
+        "name": "Danish",
+        "at": "2026-11-13T08:54+00:00",
+        "body": "Hi Emily,\n\nThanks for your patience, I'm sorry this happened.\n\nCan you confirm the delivery postcode on the order?\n\nDanish, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Emily Chen",
+        "at": "2026-11-13T10:55+00:00",
+        "body": "It's the one from the order I mentioned."
+      },
+      {
+        "author": "agent",
+        "name": "Danish",
+        "at": "2026-11-13T12:42+00:00",
+        "body": "Hi Emily,\n\nI've unlocked your account and sent a fresh reset link to emily.chen@mail.test; it's valid for 24 hours. If it's not in your inbox, please check spam for 'Brightway Home'.\n\nDanish, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1085,
+    "subject": "Where is my order?",
+    "channel": "chat",
+    "created_at": "2026-11-13T01:13+00:00",
+    "status": "solved",
+    "assignee": "Sara",
+    "requester": {
+      "name": "Emily Chen",
+      "email": "emily.chen@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Emily Chen",
+        "at": "2026-11-13T01:13+00:00",
+        "body": "Hi, I ordered a stand mixer on Nov 04 (order BW-63975) and it still hasn't arrived. Tracking hasn't moved in 4 days."
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-11-13T03:24+00:00",
+        "body": "Hi Emily,\n\nI'm sorry about this, I understand how frustrating it is.\n\nCan you confirm the delivery postcode on the order?\n\nSara, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Emily Chen",
+        "at": "2026-11-13T04:15+00:00",
+        "body": "Sure, it's 75201."
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-11-13T05:46+00:00",
+        "body": "Hi Emily,\n\nI've checked with the courier: your parcel was held at the local depot. It's been released and will be delivered tomorrow before 6pm. Here's the updated tracking link: track.brightway.test/BW-63975\n\nSara, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1064,
+    "subject": "Item arrived damaged",
+    "channel": "web_form",
+    "created_at": "2026-11-13T05:04+00:00",
+    "status": "solved",
+    "assignee": "Hina",
+    "requester": {
+      "name": "Sana Iqbal",
+      "email": "sana.iqbal@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Sana Iqbal",
+        "at": "2026-11-13T05:04+00:00",
+        "body": "The vacuum from BW-72512 stopped charging after 10 days."
+      },
+      {
+        "author": "agent",
+        "name": "Hina",
+        "at": "2026-11-13T06:13+00:00",
+        "body": "Hi Sana,\n\nCould you confirm which item this is about?\n\nHina, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Sana Iqbal",
+        "at": "2026-11-13T08:17+00:00",
+        "body": "It's the one from the order I mentioned."
+      },
+      {
+        "author": "agent",
+        "name": "Hina",
+        "at": "2026-11-13T09:34+00:00",
+        "body": "Hi Sana,\n\nSorry about that. I've arranged a free replacement for BW-72512, shipping today, and a prepaid return label for the faulty unit is in your inbox.\n\nHappy to help with anything else.\n\nHina, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1089,
+    "subject": "How do I change my delivery address?",
+    "channel": "email",
+    "created_at": "2026-11-13T17:56+00:00",
+    "status": "solved",
+    "assignee": "Omar",
+    "requester": {
+      "name": "Emily Chen",
+      "email": "emily.chen@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Emily Chen",
+        "at": "2026-11-13T17:56+00:00",
+        "body": "Does the 2-year warranty cover the coffee machine from order BW-43074 if I bought it on sale?"
+      },
+      {
+        "author": "agent",
+        "name": "Omar",
+        "at": "2026-11-13T19:48+00:00",
+        "body": "Hi Emily,\n\nThanks for reaching out, and sorry for the trouble.\n\nI'm going to pass this to our specialist team who handle this.\n\nOmar, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Emily Chen",
+        "at": "2026-11-15T14:05+00:00",
+        "body": "Any update? It's been two days."
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-11-15T17:14+00:00",
+        "body": "Hi Emily,\n\nI've picked this up from my colleague. Could you please give me your order number?\n\nSara, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Emily Chen",
+        "at": "2026-11-15T19:50+00:00",
+        "body": "I already gave this in my first message. BW-43074. This is really frustrating."
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-11-16T13:26+00:00",
+        "body": "Hi Emily,\n\nDone: I've updated the address on BW-43074. For future orders you can change it under Account > Orders > Edit address until the order ships.\n\nHappy to help with anything else.\n\nSara, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1086,
+    "subject": "Product stopped working",
+    "channel": "email",
+    "created_at": "2026-11-14T15:50+00:00",
+    "status": "open",
+    "assignee": "Sara",
+    "requester": {
+      "name": "Nadia Hussain",
+      "email": "nadia.hussain@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Nadia Hussain",
+        "at": "2026-11-14T15:50+00:00",
+        "body": "The vacuum from BW-43777 stopped charging after 10 days."
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-11-15T17:08+00:00",
+        "body": "Thanks for reaching out, and sorry for the trouble.\n\nCould you send me your order number and a photo of the damage?\n\nSara, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Nadia Hussain",
+        "at": "2026-11-15T22:28+00:00",
+        "body": "It's in my first message. BW-43777 (photo attached). Please just fix it."
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-11-16T16:13+00:00",
+        "body": "I've escalated this to the relevant team, they'll be in touch.\n\nSara, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Nadia Hussain",
+        "at": "2026-11-19T18:53+00:00",
+        "body": "Nobody has been in touch. This is the third time I'm writing. I've now called as well and was told to email."
+      },
+      {
+        "author": "agent",
+        "name": "Hina",
+        "at": "2026-11-20T05:26+00:00",
+        "body": "Hi Nadia,\n\nSorry for the wait. Can you confirm your order number and a photo of the damage so I can check?\n\nHina, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Nadia Hussain",
+        "at": "2026-11-20T06:56+00:00",
+        "body": "Unbelievable. BW-43777 (photo attached). For the FOURTH time. If this isn't fixed today I'm disputing the charge and leaving a review."
+      }
+    ]
+  },
+  {
+    "id": 1007,
+    "subject": "Question about warranty",
+    "channel": "web_form",
+    "created_at": "2026-11-14T16:25+00:00",
+    "status": "solved",
+    "assignee": "Sara",
+    "requester": {
+      "name": "Fatima Noor",
+      "email": "fatima.noor@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Fatima Noor",
+        "at": "2026-11-14T16:25+00:00",
+        "body": "How do I change the delivery address on order BW-97088? I'm moving this week."
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-11-14T19:45+00:00",
+        "body": "Hi Fatima,\n\nThanks for your patience, I'm sorry this happened.\n\nCould you confirm which item this is about?\n\nSara, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Fatima Noor",
+        "at": "2026-11-14T21:46+00:00",
+        "body": "It's the one from the order I mentioned."
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-11-15T00:28+00:00",
+        "body": "Hi Fatima,\n\nDone: I've updated the address on BW-97088. For future orders you can change it under Account > Orders > Edit address until the order ships.\n\nLet me know if there's anything else I can do.\n\nSara, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1031,
+    "subject": "Question about warranty",
+    "channel": "email",
+    "created_at": "2026-11-15T08:30+00:00",
+    "status": "solved",
+    "assignee": "Danish",
+    "requester": {
+      "name": "Priya Raman",
+      "email": "priya.raman@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Priya Raman",
+        "at": "2026-11-15T08:30+00:00",
+        "body": "How do I change the delivery address on order BW-59013? I'm moving this week."
+      },
+      {
+        "author": "agent",
+        "name": "Danish",
+        "at": "2026-11-15T17:33+00:00",
+        "body": "Hi Priya,\n\nI'm sorry about this, I understand how frustrating it is.\n\nDone: I've updated the address on BW-59013. For future orders you can change it under Account > Orders > Edit address until the order ships.\n\nHappy to help with anything else.\n\nDanish, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Priya Raman",
+        "at": "2026-11-15T20:35+00:00",
+        "body": "Thanks, that's sorted."
+      }
+    ]
+  },
+  {
+    "id": 1008,
+    "subject": "How do I change my delivery address?",
+    "channel": "web_form",
+    "created_at": "2026-11-16T16:44+00:00",
+    "status": "solved",
+    "assignee": "Danish",
+    "requester": {
+      "name": "Daniel Kim",
+      "email": "daniel.kim@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Daniel Kim",
+        "at": "2026-11-16T16:44+00:00",
+        "body": "How do I change the delivery address on order BW-68870? I'm moving this week."
+      },
+      {
+        "author": "agent",
+        "name": "Danish",
+        "at": "2026-11-17T11:59+00:00",
+        "body": "Hi Daniel,\n\nI'm sorry about this, I understand how frustrating it is.\n\nI'm going to pass this to our specialist team who handle this.\n\nDanish, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Daniel Kim",
+        "at": "2026-11-19T13:36+00:00",
+        "body": "Any update? It's been two days."
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-11-19T23:18+00:00",
+        "body": "Hi Daniel,\n\nI've picked this up from my colleague. Could you please give me your order number?\n\nSara, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Daniel Kim",
+        "at": "2026-11-20T00:45+00:00",
+        "body": "I already gave this in my first message. BW-68870. This is really frustrating."
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-11-20T09:35+00:00",
+        "body": "Hi Daniel,\n\nDone: I've updated the address on BW-68870. For future orders you can change it under Account > Orders > Edit address until the order ships.\n\nLet me know if there's anything else I can do.\n\nSara, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1013,
+    "subject": "Question about warranty",
+    "channel": "email",
+    "created_at": "2026-11-16T23:26+00:00",
+    "status": "solved",
+    "assignee": "Omar",
+    "requester": {
+      "name": "Fatima Noor",
+      "email": "fatima.noor@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Fatima Noor",
+        "at": "2026-11-16T23:26+00:00",
+        "body": "My discount code WINTER15 isn't working at checkout. What am I doing wrong?"
+      },
+      {
+        "author": "agent",
+        "name": "Omar",
+        "at": "2026-11-17T06:21+00:00",
+        "body": "Hi Fatima,\n\nTo look into this, could you send me your order number?\n\nOmar, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Fatima Noor",
+        "at": "2026-11-17T11:39+00:00",
+        "body": "I already put that in my first message. Here it is again: BW-66901."
+      },
+      {
+        "author": "agent",
+        "name": "Omar",
+        "at": "2026-11-17T22:09+00:00",
+        "body": "Hi Fatima,\n\nDone: I've updated the address on BW-66901. For future orders you can change it under Account > Orders > Edit address until the order ships.\n\nLet me know if there's anything else I can do.\n\nOmar, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1054,
+    "subject": "Locked out of account",
+    "channel": "chat",
+    "created_at": "2026-11-17T12:11+00:00",
+    "status": "solved",
+    "assignee": "Danish",
+    "requester": {
+      "name": "Liam Walsh",
+      "email": "liam.walsh@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Liam Walsh",
+        "at": "2026-11-17T12:11+00:00",
+        "body": "Reset link says 'expired' every time I click it. Account email liam.walsh@mail.test."
+      },
+      {
+        "author": "agent",
+        "name": "Danish",
+        "at": "2026-11-18T00:11+00:00",
+        "body": "I'm sorry about this, I understand how frustrating it is.\n\nCan you confirm the delivery postcode on the order?\n\nDanish, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Liam Walsh",
+        "at": "2026-11-18T02:45+00:00",
+        "body": "Sure, it's 75201."
+      },
+      {
+        "author": "agent",
+        "name": "Danish",
+        "at": "2026-11-18T04:04+00:00",
+        "body": "Hi Liam,\n\nI've unlocked your account and sent a fresh reset link to liam.walsh@mail.test; it's valid for 24 hours. If it's not in your inbox, please check spam for 'Brightway Home'.\n\nHappy to help with anything else.\n\nDanish, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1083,
+    "subject": "Delivery late",
+    "channel": "email",
+    "created_at": "2026-11-17T14:02+00:00",
+    "status": "solved",
+    "assignee": "Danish",
+    "requester": {
+      "name": "Mariam Javed",
+      "email": "mariam.javed@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Mariam Javed",
+        "at": "2026-11-17T14:02+00:00",
+        "body": "My order BW-51221 was supposed to arrive yesterday. Can you tell me where it is?"
+      },
+      {
+        "author": "agent",
+        "name": "Danish",
+        "at": "2026-11-17T20:11+00:00",
+        "body": "I'm sorry about this, I understand how frustrating it is.\n\nI've checked with the courier: your parcel was held at the local depot. It's been released and will be delivered tomorrow before 6pm. Here's the updated tracking link: track.brightway.test/BW-51221\n\nDanish, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Mariam Javed",
+        "at": "2026-11-17T23:21+00:00",
+        "body": "Great, thanks for the quick help."
+      }
+    ]
+  },
+  {
+    "id": 1029,
+    "subject": "How do I change my delivery address?",
+    "channel": "email",
+    "created_at": "2026-11-17T19:37+00:00",
+    "status": "solved",
+    "assignee": "Sara",
+    "requester": {
+      "name": "James Carter",
+      "email": "james.carter@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "James Carter",
+        "at": "2026-11-17T19:37+00:00",
+        "body": "How do I change the delivery address on order BW-98821? I'm moving this week."
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-11-17T22:22+00:00",
+        "body": "Hi James,\n\nThanks for reaching out, and sorry for the trouble.\n\nDone: I've updated the address on BW-98821. For future orders you can change it under Account > Orders > Edit address until the order ships.\n\nLet me know if there's anything else I can do.\n\nSara, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "James Carter",
+        "at": "2026-11-18T02:16+00:00",
+        "body": "Great, thanks for the quick help."
+      }
+    ]
+  },
+  {
+    "id": 1018,
+    "subject": "Delivery late",
+    "channel": "email",
+    "created_at": "2026-11-18T09:47+00:00",
+    "status": "solved",
+    "assignee": "Bilal",
+    "requester": {
+      "name": "Priya Raman",
+      "email": "priya.raman@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Priya Raman",
+        "at": "2026-11-18T09:47+00:00",
+        "body": "Hi, I ordered a stand mixer on Nov 13 (order BW-86013) and it still hasn't arrived. Tracking hasn't moved in 4 days."
+      },
+      {
+        "author": "agent",
+        "name": "Bilal",
+        "at": "2026-11-18T10:02+00:00",
+        "body": "I've checked with the courier: your parcel was held at the local depot. It's been released and will be delivered tomorrow before 6pm. Here's the updated tracking link: track.brightway.test/BW-86013\n\nBilal, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Priya Raman",
+        "at": "2026-11-18T12:17+00:00",
+        "body": "Thanks, that's sorted."
+      }
+    ]
+  },
+  {
+    "id": 1055,
+    "subject": "Delivery late",
+    "channel": "email",
+    "created_at": "2026-11-18T10:51+00:00",
+    "status": "solved",
+    "assignee": "Bilal",
+    "requester": {
+      "name": "James Carter",
+      "email": "james.carter@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "James Carter",
+        "at": "2026-11-18T10:51+00:00",
+        "body": "Tracking for BW-59401 says 'label created' for a week now. Is it actually shipped?"
+      },
+      {
+        "author": "agent",
+        "name": "Bilal",
+        "at": "2026-11-18T12:00+00:00",
+        "body": "I've checked with the courier: your parcel was held at the local depot. It's been released and will be delivered tomorrow before 6pm. Here's the updated tracking link: track.brightway.test/BW-59401\n\nBilal, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "James Carter",
+        "at": "2026-11-18T12:56+00:00",
+        "body": "Perfect, thank you!"
+      }
+    ]
+  },
+  {
+    "id": 1099,
+    "subject": "Where is my order?",
+    "channel": "email",
+    "created_at": "2026-11-19T23:54+00:00",
+    "status": "solved",
+    "assignee": "Bilal",
+    "requester": {
+      "name": "Sofia Rossi",
+      "email": "sofia.rossi@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Sofia Rossi",
+        "at": "2026-11-19T23:54+00:00",
+        "body": "Tracking for BW-61842 says 'label created' for a week now. Is it actually shipped?"
+      },
+      {
+        "author": "agent",
+        "name": "Bilal",
+        "at": "2026-11-20T00:51+00:00",
+        "body": "Thanks for your patience, I'm sorry this happened.\n\nI'm going to pass this to our specialist team who handle this.\n\nBilal, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Sofia Rossi",
+        "at": "2026-11-21T17:03+00:00",
+        "body": "Any update? It's been two days."
+      },
+      {
+        "author": "agent",
+        "name": "Omar",
+        "at": "2026-11-21T22:41+00:00",
+        "body": "Hi Sofia,\n\nI've picked this up from my colleague. Could you please give me your order number?\n\nOmar, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Sofia Rossi",
+        "at": "2026-11-22T02:03+00:00",
+        "body": "I already gave this in my first message. BW-61842. This is really frustrating."
+      },
+      {
+        "author": "agent",
+        "name": "Omar",
+        "at": "2026-11-22T12:11+00:00",
+        "body": "I've checked with the courier: your parcel was held at the local depot. It's been released and will be delivered tomorrow before 6pm. Here's the updated tracking link: track.brightway.test/BW-61842\n\nLet me know if there's anything else I can do.\n\nOmar, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1100,
+    "subject": "Refund for returned item",
+    "channel": "email",
+    "created_at": "2026-11-20T06:07+00:00",
+    "status": "solved",
+    "assignee": "Hina",
+    "requester": {
+      "name": "Olivia Brown",
+      "email": "olivia.brown@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Olivia Brown",
+        "at": "2026-11-20T06:07+00:00",
+        "body": "I'd like to know the status of my refund for order BW-41058. The courier shows you received it."
+      },
+      {
+        "author": "agent",
+        "name": "Hina",
+        "at": "2026-11-20T21:49+00:00",
+        "body": "Hi Olivia,\n\nThanks for reaching out, and sorry for the trouble.\n\nTo look into this, could you send me your order number and the last 4 digits of the card?\n\nHina, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Olivia Brown",
+        "at": "2026-11-21T00:45+00:00",
+        "body": "I already put that in my first message. Here it is again: BW-41058, card ending 4417."
+      },
+      {
+        "author": "agent",
+        "name": "Hina",
+        "at": "2026-11-21T09:11+00:00",
+        "body": "Hi Olivia,\n\nYour refund of $89.99 for BW-41058 was processed today. Card refunds take 3-5 business days to appear; the reference is RF-BW-41058.\n\nHappy to help with anything else.\n\nHina, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1028,
+    "subject": "Refund for returned item",
+    "channel": "email",
+    "created_at": "2026-11-21T06:43+00:00",
+    "status": "open",
+    "assignee": "Sara",
+    "requester": {
+      "name": "Nadia Hussain",
+      "email": "nadia.hussain@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Nadia Hussain",
+        "at": "2026-11-21T06:43+00:00",
+        "body": "Hello, you confirmed my return for BW-80053 on the 3rd but the money isn't back on my card."
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-11-21T22:53+00:00",
+        "body": "Hi Nadia,\n\nThanks for your patience, I'm sorry this happened.\n\nCould you send me your order number and the last 4 digits of the card?\n\nSara, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Nadia Hussain",
+        "at": "2026-11-22T02:32+00:00",
+        "body": "It's in my first message. BW-80053, card ending 4417. Please just fix it."
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-11-22T16:28+00:00",
+        "body": "Hi Nadia,\n\nI've escalated this to the relevant team, they'll be in touch.\n\nSara, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Nadia Hussain",
+        "at": "2026-11-25T22:13+00:00",
+        "body": "Nobody has been in touch. This is the third time I'm writing. I've now called as well and was told to email."
+      },
+      {
+        "author": "agent",
+        "name": "Bilal",
+        "at": "2026-11-26T23:40+00:00",
+        "body": "Hi Nadia,\n\nSorry for the wait. Can you confirm your order number and the last 4 digits of the card so I can check?\n\nBilal, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Nadia Hussain",
+        "at": "2026-11-27T02:25+00:00",
+        "body": "Unbelievable. BW-80053, card ending 4417. For the FOURTH time. If this isn't fixed today I'm disputing the charge and leaving a review."
+      }
+    ]
+  },
+  {
+    "id": 1033,
+    "subject": "Refund not received",
+    "channel": "web_form",
+    "created_at": "2026-11-21T15:41+00:00",
+    "status": "solved",
+    "assignee": "Bilal",
+    "requester": {
+      "name": "Ayesha Khan",
+      "email": "ayesha.khan@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Ayesha Khan",
+        "at": "2026-11-21T15:41+00:00",
+        "body": "I returned the air fryer from order BW-72401 two weeks ago and still have no refund."
+      },
+      {
+        "author": "agent",
+        "name": "Bilal",
+        "at": "2026-11-21T16:59+00:00",
+        "body": "Can you confirm the delivery postcode on the order?\n\nBilal, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Ayesha Khan",
+        "at": "2026-11-21T18:35+00:00",
+        "body": "It's the one from the order I mentioned."
+      },
+      {
+        "author": "agent",
+        "name": "Bilal",
+        "at": "2026-11-21T19:28+00:00",
+        "body": "Your refund of $89.99 for BW-72401 was processed today. Card refunds take 3-5 business days to appear; the reference is RF-BW-72401.\n\nBilal, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1071,
+    "subject": "Where is my refund?",
+    "channel": "chat",
+    "created_at": "2026-11-22T04:43+00:00",
+    "status": "open",
+    "assignee": "Omar",
+    "requester": {
+      "name": "Ethan Moore",
+      "email": "ethan.moore@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Ethan Moore",
+        "at": "2026-11-22T04:43+00:00",
+        "body": "Hello, you confirmed my return for BW-79019 on the 3rd but the money isn't back on my card."
+      },
+      {
+        "author": "agent",
+        "name": "Omar",
+        "at": "2026-11-22T17:12+00:00",
+        "body": "Hi Ethan,\n\nThanks for your patience, I'm sorry this happened.\n\nCould you send me your order number and the last 4 digits of the card?\n\nOmar, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Ethan Moore",
+        "at": "2026-11-22T21:44+00:00",
+        "body": "It's in my first message. BW-79019, card ending 4417. Please just fix it."
+      },
+      {
+        "author": "agent",
+        "name": "Omar",
+        "at": "2026-11-23T21:41+00:00",
+        "body": "Hi Ethan,\n\nI've escalated this to the relevant team, they'll be in touch.\n\nOmar, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Ethan Moore",
+        "at": "2026-11-26T19:01+00:00",
+        "body": "Nobody has been in touch. This is the third time I'm writing. I've now called as well and was told to email."
+      },
+      {
+        "author": "agent",
+        "name": "Bilal",
+        "at": "2026-11-27T21:42+00:00",
+        "body": "Sorry for the wait. Can you confirm your order number and the last 4 digits of the card so I can check?\n\nBilal, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Ethan Moore",
+        "at": "2026-11-28T00:18+00:00",
+        "body": "Unbelievable. BW-79019, card ending 4417. For the FOURTH time. If this isn't fixed today I'm disputing the charge and leaving a review."
+      }
+    ]
+  },
+  {
+    "id": 1017,
+    "subject": "How do I change my delivery address?",
+    "channel": "email",
+    "created_at": "2026-11-22T08:10+00:00",
+    "status": "solved",
+    "assignee": "Omar",
+    "requester": {
+      "name": "Fatima Noor",
+      "email": "fatima.noor@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Fatima Noor",
+        "at": "2026-11-22T08:10+00:00",
+        "body": "My discount code WINTER15 isn't working at checkout. What am I doing wrong?"
+      },
+      {
+        "author": "agent",
+        "name": "Omar",
+        "at": "2026-11-22T09:42+00:00",
+        "body": "Hi Fatima,\n\nI'm sorry about this, I understand how frustrating it is.\n\nDone: I've updated the address on BW-75305. For future orders you can change it under Account > Orders > Edit address until the order ships.\n\nOmar, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Fatima Noor",
+        "at": "2026-11-22T12:02+00:00",
+        "body": "Great, thanks for the quick help."
+      }
+    ]
+  },
+  {
+    "id": 1074,
+    "subject": "Double charge on my card",
+    "channel": "web_form",
+    "created_at": "2026-11-22T16:11+00:00",
+    "status": "solved",
+    "assignee": "Omar",
+    "requester": {
+      "name": "Usman Tariq",
+      "email": "usman.tariq@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Usman Tariq",
+        "at": "2026-11-22T16:11+00:00",
+        "body": "I was charged twice for order BW-66374. Two payments of $64.50 on my statement."
+      },
+      {
+        "author": "agent",
+        "name": "Omar",
+        "at": "2026-11-22T17:52+00:00",
+        "body": "Hi Usman,\n\nThanks for your patience, I'm sorry this happened.\n\nYou're right: the second charge on BW-66374 was a duplicate authorisation. I've voided it, so it will drop off your statement within 2 business days.\n\nLet me know if there's anything else I can do.\n\nOmar, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Usman Tariq",
+        "at": "2026-11-22T20:03+00:00",
+        "body": "Perfect, thank you!"
+      }
+    ]
+  },
+  {
+    "id": 1092,
+    "subject": "Locked out of account",
+    "channel": "chat",
+    "created_at": "2026-11-22T21:59+00:00",
+    "status": "open",
+    "assignee": "Danish",
+    "requester": {
+      "name": "Nadia Hussain",
+      "email": "nadia.hussain@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Nadia Hussain",
+        "at": "2026-11-22T21:59+00:00",
+        "body": "I can't log in. The password reset email never arrives. My email is nadia.hussain@mail.test."
+      },
+      {
+        "author": "agent",
+        "name": "Danish",
+        "at": "2026-11-24T06:03+00:00",
+        "body": "Hi Nadia,\n\nI'm sorry about this, I understand how frustrating it is.\n\nCould you send me the email address on your account?\n\nDanish, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Nadia Hussain",
+        "at": "2026-11-24T10:02+00:00",
+        "body": "It's in my first message. nadia.hussain@mail.test. Please just fix it."
+      },
+      {
+        "author": "agent",
+        "name": "Danish",
+        "at": "2026-11-24T21:22+00:00",
+        "body": "I've escalated this to the relevant team, they'll be in touch.\n\nDanish, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Nadia Hussain",
+        "at": "2026-11-27T12:22+00:00",
+        "body": "Nobody has been in touch. This is the third time I'm writing. I've now called as well and was told to email."
+      },
+      {
+        "author": "agent",
+        "name": "Bilal",
+        "at": "2026-11-28T04:38+00:00",
+        "body": "Sorry for the wait. Can you confirm the email address on your account so I can check?\n\nBilal, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Nadia Hussain",
+        "at": "2026-11-28T07:50+00:00",
+        "body": "Unbelievable. nadia.hussain@mail.test. For the FOURTH time. If this isn't fixed today I'm disputing the charge and leaving a review."
+      }
+    ]
+  },
+  {
+    "id": 1056,
+    "subject": "Password reset not working",
+    "channel": "email",
+    "created_at": "2026-11-22T23:28+00:00",
+    "status": "solved",
+    "assignee": "Hina",
+    "requester": {
+      "name": "Mariam Javed",
+      "email": "mariam.javed@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Mariam Javed",
+        "at": "2026-11-22T23:28+00:00",
+        "body": "I can't log in. The password reset email never arrives. My email is mariam.javed@mail.test."
+      },
+      {
+        "author": "agent",
+        "name": "Hina",
+        "at": "2026-11-23T18:59+00:00",
+        "body": "Hi Mariam,\n\nThanks for reaching out, and sorry for the trouble.\n\nTo look into this, could you send me the email address on your account?\n\nHina, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Mariam Javed",
+        "at": "2026-11-24T02:59+00:00",
+        "body": "I already put that in my first message. Here it is again: mariam.javed@mail.test."
+      },
+      {
+        "author": "agent",
+        "name": "Hina",
+        "at": "2026-11-24T19:06+00:00",
+        "body": "Hi Mariam,\n\nI've unlocked your account and sent a fresh reset link to mariam.javed@mail.test; it's valid for 24 hours. If it's not in your inbox, please check spam for 'Brightway Home'.\n\nLet me know if there's anything else I can do.\n\nHina, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1098,
+    "subject": "Delivery late",
+    "channel": "email",
+    "created_at": "2026-11-23T04:33+00:00",
+    "status": "solved",
+    "assignee": "Bilal",
+    "requester": {
+      "name": "Ethan Moore",
+      "email": "ethan.moore@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Ethan Moore",
+        "at": "2026-11-23T04:33+00:00",
+        "body": "Tracking for BW-86112 says 'label created' for a week now. Is it actually shipped?"
+      },
+      {
+        "author": "agent",
+        "name": "Bilal",
+        "at": "2026-11-24T00:23+00:00",
+        "body": "Hi Ethan,\n\nI'm sorry about this, I understand how frustrating it is.\n\nTo look into this, could you send me your order number?\n\nBilal, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Ethan Moore",
+        "at": "2026-11-24T02:51+00:00",
+        "body": "I already put that in my first message. Here it is again: BW-86112."
+      },
+      {
+        "author": "agent",
+        "name": "Bilal",
+        "at": "2026-11-24T12:17+00:00",
+        "body": "I've checked with the courier: your parcel was held at the local depot. It's been released and will be delivered tomorrow before 6pm. Here's the updated tracking link: track.brightway.test/BW-86112\n\nLet me know if there's anything else I can do.\n\nBilal, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1026,
+    "subject": "Can't log in",
+    "channel": "email",
+    "created_at": "2026-11-23T15:24+00:00",
+    "status": "solved",
+    "assignee": "Omar",
+    "requester": {
+      "name": "Liam Walsh",
+      "email": "liam.walsh@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Liam Walsh",
+        "at": "2026-11-23T15:24+00:00",
+        "body": "I can't log in. The password reset email never arrives. My email is liam.walsh@mail.test."
+      },
+      {
+        "author": "agent",
+        "name": "Omar",
+        "at": "2026-11-23T18:21+00:00",
+        "body": "Hi Liam,\n\nI'm sorry about this, I understand how frustrating it is.\n\nI've unlocked your account and sent a fresh reset link to liam.walsh@mail.test; it's valid for 24 hours. If it's not in your inbox, please check spam for 'Brightway Home'.\n\nIs there anything else I can help with?\n\nOmar, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Liam Walsh",
+        "at": "2026-11-23T21:07+00:00",
+        "body": "Perfect, thank you!"
+      }
+    ]
+  },
+  {
+    "id": 1066,
+    "subject": "Tracking not updating",
+    "channel": "web_form",
+    "created_at": "2026-11-24T00:37+00:00",
+    "status": "solved",
+    "assignee": "Hina",
+    "requester": {
+      "name": "Carlos Mendes",
+      "email": "carlos.mendes@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Carlos Mendes",
+        "at": "2026-11-24T00:37+00:00",
+        "body": "Tracking for BW-66860 says 'label created' for a week now. Is it actually shipped?"
+      },
+      {
+        "author": "agent",
+        "name": "Hina",
+        "at": "2026-11-24T20:41+00:00",
+        "body": "Hi Carlos,\n\nThanks for reaching out, and sorry for the trouble.\n\nTo look into this, could you send me your order number?\n\nHina, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Carlos Mendes",
+        "at": "2026-11-25T02:45+00:00",
+        "body": "I already put that in my first message. Here it is again: BW-66860."
+      },
+      {
+        "author": "agent",
+        "name": "Hina",
+        "at": "2026-11-25T15:20+00:00",
+        "body": "Hi Carlos,\n\nI've checked with the courier: your parcel was held at the local depot. It's been released and will be delivered tomorrow before 6pm. Here's the updated tracking link: track.brightway.test/BW-66860\n\nHina, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1030,
+    "subject": "Question about warranty",
+    "channel": "chat",
+    "created_at": "2026-11-24T02:50+00:00",
+    "status": "solved",
+    "assignee": "Sara",
+    "requester": {
+      "name": "Priya Raman",
+      "email": "priya.raman@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Priya Raman",
+        "at": "2026-11-24T02:50+00:00",
+        "body": "How do I change the delivery address on order BW-93522? I'm moving this week."
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-11-24T05:08+00:00",
+        "body": "Hi Priya,\n\nThanks for reaching out, and sorry for the trouble.\n\nI'm going to pass this to our specialist team who handle this.\n\nSara, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Priya Raman",
+        "at": "2026-11-26T00:24+00:00",
+        "body": "Any update? It's been two days."
+      },
+      {
+        "author": "agent",
+        "name": "Hina",
+        "at": "2026-11-26T04:29+00:00",
+        "body": "Hi Priya,\n\nI've picked this up from my colleague. Could you please give me your order number?\n\nHina, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Priya Raman",
+        "at": "2026-11-26T06:56+00:00",
+        "body": "I already gave this in my first message. BW-93522. This is really frustrating."
+      },
+      {
+        "author": "agent",
+        "name": "Hina",
+        "at": "2026-11-26T15:52+00:00",
+        "body": "Hi Priya,\n\nDone: I've updated the address on BW-93522. For future orders you can change it under Account > Orders > Edit address until the order ships.\n\nHappy to help with anything else.\n\nHina, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1036,
+    "subject": "Double charge on my card",
+    "channel": "chat",
+    "created_at": "2026-11-24T11:52+00:00",
+    "status": "solved",
+    "assignee": "Sara",
+    "requester": {
+      "name": "Ayesha Khan",
+      "email": "ayesha.khan@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Ayesha Khan",
+        "at": "2026-11-24T11:52+00:00",
+        "body": "I was charged $120 but my order BW-54497 total was $95."
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-11-24T15:16+00:00",
+        "body": "Hi Ayesha,\n\nCould you confirm which item this is about?\n\nSara, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Ayesha Khan",
+        "at": "2026-11-24T16:41+00:00",
+        "body": "It's the one from the order I mentioned."
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-11-24T19:02+00:00",
+        "body": "Hi Ayesha,\n\nYou're right: the second charge on BW-54497 was a duplicate authorisation. I've voided it, so it will drop off your statement within 2 business days.\n\nIs there anything else I can help with?\n\nSara, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1096,
+    "subject": "Wrong amount charged",
+    "channel": "chat",
+    "created_at": "2026-11-24T14:33+00:00",
+    "status": "solved",
+    "assignee": "Omar",
+    "requester": {
+      "name": "Nadia Hussain",
+      "email": "nadia.hussain@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Nadia Hussain",
+        "at": "2026-11-24T14:33+00:00",
+        "body": "My card shows two charges for the same order (BW-83804). Please fix this."
+      },
+      {
+        "author": "agent",
+        "name": "Omar",
+        "at": "2026-11-25T11:15+00:00",
+        "body": "Hi Nadia,\n\nTo look into this, could you send me your order number and a screenshot of the charges?\n\nOmar, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Nadia Hussain",
+        "at": "2026-11-25T17:12+00:00",
+        "body": "I already put that in my first message. Here it is again: BW-83804 (screenshot attached)."
+      },
+      {
+        "author": "agent",
+        "name": "Omar",
+        "at": "2026-11-25T23:36+00:00",
+        "body": "Hi Nadia,\n\nYou're right: the second charge on BW-83804 was a duplicate authorisation. I've voided it, so it will drop off your statement within 2 business days.\n\nIs there anything else I can help with?\n\nOmar, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1059,
+    "subject": "Refund not received",
+    "channel": "web_form",
+    "created_at": "2026-11-24T15:41+00:00",
+    "status": "solved",
+    "assignee": "Omar",
+    "requester": {
+      "name": "James Carter",
+      "email": "james.carter@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "James Carter",
+        "at": "2026-11-24T15:41+00:00",
+        "body": "Hello, you confirmed my return for BW-82605 on the 3rd but the money isn't back on my card."
+      },
+      {
+        "author": "agent",
+        "name": "Omar",
+        "at": "2026-11-24T16:57+00:00",
+        "body": "Can you confirm the delivery postcode on the order?\n\nOmar, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "James Carter",
+        "at": "2026-11-24T18:17+00:00",
+        "body": "It's the one from the order I mentioned."
+      },
+      {
+        "author": "agent",
+        "name": "Omar",
+        "at": "2026-11-24T18:59+00:00",
+        "body": "Your refund of $89.99 for BW-82605 was processed today. Card refunds take 3-5 business days to appear; the reference is RF-BW-82605.\n\nLet me know if there's anything else I can do.\n\nOmar, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1069,
+    "subject": "Can't log in",
+    "channel": "web_form",
+    "created_at": "2026-11-25T01:13+00:00",
+    "status": "solved",
+    "assignee": "Hina",
+    "requester": {
+      "name": "James Carter",
+      "email": "james.carter@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "James Carter",
+        "at": "2026-11-25T01:13+00:00",
+        "body": "My account is locked after too many attempts. Email on the account: james.carter@mail.test."
+      },
+      {
+        "author": "agent",
+        "name": "Hina",
+        "at": "2026-11-25T02:08+00:00",
+        "body": "Hi James,\n\nThanks for your patience, I'm sorry this happened.\n\nI've unlocked your account and sent a fresh reset link to james.carter@mail.test; it's valid for 24 hours. If it's not in your inbox, please check spam for 'Brightway Home'.\n\nHappy to help with anything else.\n\nHina, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "James Carter",
+        "at": "2026-11-25T03:24+00:00",
+        "body": "Thanks, that's sorted."
+      }
+    ]
+  },
+  {
+    "id": 1037,
+    "subject": "Item arrived damaged",
+    "channel": "web_form",
+    "created_at": "2026-11-25T01:32+00:00",
+    "status": "solved",
+    "assignee": "Danish",
+    "requester": {
+      "name": "Usman Tariq",
+      "email": "usman.tariq@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Usman Tariq",
+        "at": "2026-11-25T01:32+00:00",
+        "body": "My blender (order BW-51573) arrived with a cracked jug. Photo attached."
+      },
+      {
+        "author": "agent",
+        "name": "Danish",
+        "at": "2026-11-25T19:26+00:00",
+        "body": "Hi Usman,\n\nThanks for your patience, I'm sorry this happened.\n\nCould you confirm which item this is about?\n\nDanish, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Usman Tariq",
+        "at": "2026-11-25T22:21+00:00",
+        "body": "Sure, it's 75201."
+      },
+      {
+        "author": "agent",
+        "name": "Danish",
+        "at": "2026-11-25T23:01+00:00",
+        "body": "Hi Usman,\n\nSorry about that. I've arranged a free replacement for BW-51573, shipping today, and a prepaid return label for the faulty unit is in your inbox.\n\nDanish, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1084,
+    "subject": "Where is my refund?",
+    "channel": "web_form",
+    "created_at": "2026-11-25T08:39+00:00",
+    "status": "solved",
+    "assignee": "Sara",
+    "requester": {
+      "name": "Usman Tariq",
+      "email": "usman.tariq@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Usman Tariq",
+        "at": "2026-11-25T08:39+00:00",
+        "body": "Hello, you confirmed my return for BW-94646 on the 3rd but the money isn't back on my card."
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-11-25T10:49+00:00",
+        "body": "Hi Usman,\n\nThanks for reaching out, and sorry for the trouble.\n\nYour refund of $89.99 for BW-94646 was processed today. Card refunds take 3-5 business days to appear; the reference is RF-BW-94646.\n\nHappy to help with anything else.\n\nSara, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Usman Tariq",
+        "at": "2026-11-25T12:16+00:00",
+        "body": "Perfect, thank you!"
+      }
+    ]
+  },
+  {
+    "id": 1052,
+    "subject": "Wrong amount charged",
+    "channel": "email",
+    "created_at": "2026-11-26T03:39+00:00",
+    "status": "solved",
+    "assignee": "Omar",
+    "requester": {
+      "name": "Ayesha Khan",
+      "email": "ayesha.khan@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Ayesha Khan",
+        "at": "2026-11-26T03:39+00:00",
+        "body": "I was charged twice for order BW-79420. Two payments of $64.50 on my statement."
+      },
+      {
+        "author": "agent",
+        "name": "Omar",
+        "at": "2026-11-26T04:27+00:00",
+        "body": "Hi Ayesha,\n\nI'm going to pass this to our specialist team who handle this.\n\nOmar, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Ayesha Khan",
+        "at": "2026-11-28T00:19+00:00",
+        "body": "Any update? It's been two days."
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-11-28T04:37+00:00",
+        "body": "I've picked this up from my colleague. Could you please give me your order number and a screenshot of the charges?\n\nSara, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Ayesha Khan",
+        "at": "2026-11-28T07:48+00:00",
+        "body": "I already gave this in my first message. BW-79420 (screenshot attached). This is really frustrating."
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-11-29T00:33+00:00",
+        "body": "Hi Ayesha,\n\nYou're right: the second charge on BW-79420 was a duplicate authorisation. I've voided it, so it will drop off your statement within 2 business days.\n\nIs there anything else I can help with?\n\nSara, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1010,
+    "subject": "Double charge on my card",
+    "channel": "chat",
+    "created_at": "2026-11-27T09:42+00:00",
+    "status": "solved",
+    "assignee": "Omar",
+    "requester": {
+      "name": "Priya Raman",
+      "email": "priya.raman@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Priya Raman",
+        "at": "2026-11-27T09:42+00:00",
+        "body": "I was charged twice for order BW-48818. Two payments of $64.50 on my statement."
+      },
+      {
+        "author": "agent",
+        "name": "Omar",
+        "at": "2026-11-27T20:57+00:00",
+        "body": "Hi Priya,\n\nTo look into this, could you send me your order number and a screenshot of the charges?\n\nOmar, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Priya Raman",
+        "at": "2026-11-27T23:58+00:00",
+        "body": "I already put that in my first message. Here it is again: BW-48818 (screenshot attached)."
+      },
+      {
+        "author": "agent",
+        "name": "Omar",
+        "at": "2026-11-28T15:36+00:00",
+        "body": "Hi Priya,\n\nYou're right: the second charge on BW-48818 was a duplicate authorisation. I've voided it, so it will drop off your statement within 2 business days.\n\nIs there anything else I can help with?\n\nOmar, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1041,
+    "subject": "Tracking not updating",
+    "channel": "chat",
+    "created_at": "2026-11-27T10:58+00:00",
+    "status": "solved",
+    "assignee": "Bilal",
+    "requester": {
+      "name": "Liam Walsh",
+      "email": "liam.walsh@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Liam Walsh",
+        "at": "2026-11-27T10:58+00:00",
+        "body": "Tracking for BW-52951 says 'label created' for a week now. Is it actually shipped?"
+      },
+      {
+        "author": "agent",
+        "name": "Bilal",
+        "at": "2026-11-28T01:57+00:00",
+        "body": "Hi Liam,\n\nTo look into this, could you send me your order number?\n\nBilal, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Liam Walsh",
+        "at": "2026-11-28T05:18+00:00",
+        "body": "I already put that in my first message. Here it is again: BW-52951."
+      },
+      {
+        "author": "agent",
+        "name": "Bilal",
+        "at": "2026-11-28T22:03+00:00",
+        "body": "Hi Liam,\n\nI've checked with the courier: your parcel was held at the local depot. It's been released and will be delivered tomorrow before 6pm. Here's the updated tracking link: track.brightway.test/BW-52951\n\nIs there anything else I can help with?\n\nBilal, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1063,
+    "subject": "Where is my refund?",
+    "channel": "email",
+    "created_at": "2026-11-27T23:54+00:00",
+    "status": "solved",
+    "assignee": "Hina",
+    "requester": {
+      "name": "Sana Iqbal",
+      "email": "sana.iqbal@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Sana Iqbal",
+        "at": "2026-11-27T23:54+00:00",
+        "body": "I'd like to know the status of my refund for order BW-68545. The courier shows you received it."
+      },
+      {
+        "author": "agent",
+        "name": "Hina",
+        "at": "2026-11-28T01:20+00:00",
+        "body": "Hi Sana,\n\nThanks for your patience, I'm sorry this happened.\n\nCould you confirm which item this is about?\n\nHina, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Sana Iqbal",
+        "at": "2026-11-28T02:30+00:00",
+        "body": "Sure, it's 75201."
+      },
+      {
+        "author": "agent",
+        "name": "Hina",
+        "at": "2026-11-28T03:07+00:00",
+        "body": "Hi Sana,\n\nYour refund of $89.99 for BW-68545 was processed today. Card refunds take 3-5 business days to appear; the reference is RF-BW-68545.\n\nHina, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1050,
+    "subject": "Refund not received",
+    "channel": "email",
+    "created_at": "2026-11-28T23:05+00:00",
+    "status": "solved",
+    "assignee": "Bilal",
+    "requester": {
+      "name": "Nadia Hussain",
+      "email": "nadia.hussain@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Nadia Hussain",
+        "at": "2026-11-28T23:05+00:00",
+        "body": "Hello, you confirmed my return for BW-99178 on the 3rd but the money isn't back on my card."
+      },
+      {
+        "author": "agent",
+        "name": "Bilal",
+        "at": "2026-11-29T00:00+00:00",
+        "body": "Your refund of $89.99 for BW-99178 was processed today. Card refunds take 3-5 business days to appear; the reference is RF-BW-99178.\n\nHappy to help with anything else.\n\nBilal, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Nadia Hussain",
+        "at": "2026-11-29T02:59+00:00",
+        "body": "Thanks, that's sorted."
+      }
+    ]
+  },
+  {
+    "id": 1051,
+    "subject": "Refund for returned item",
+    "channel": "email",
+    "created_at": "2026-11-29T19:47+00:00",
+    "status": "solved",
+    "assignee": "Hina",
+    "requester": {
+      "name": "Priya Raman",
+      "email": "priya.raman@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Priya Raman",
+        "at": "2026-11-29T19:47+00:00",
+        "body": "I'd like to know the status of my refund for order BW-56030. The courier shows you received it."
+      },
+      {
+        "author": "agent",
+        "name": "Hina",
+        "at": "2026-11-29T21:04+00:00",
+        "body": "Hi Priya,\n\nI'm sorry about this, I understand how frustrating it is.\n\nCould you confirm which item this is about?\n\nHina, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Priya Raman",
+        "at": "2026-11-29T22:42+00:00",
+        "body": "It's the one from the order I mentioned."
+      },
+      {
+        "author": "agent",
+        "name": "Hina",
+        "at": "2026-11-30T00:33+00:00",
+        "body": "Hi Priya,\n\nYour refund of $89.99 for BW-56030 was processed today. Card refunds take 3-5 business days to appear; the reference is RF-BW-56030.\n\nHappy to help with anything else.\n\nHina, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1032,
+    "subject": "Where is my refund?",
+    "channel": "chat",
+    "created_at": "2026-11-30T03:41+00:00",
+    "status": "solved",
+    "assignee": "Omar",
+    "requester": {
+      "name": "Carlos Mendes",
+      "email": "carlos.mendes@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Carlos Mendes",
+        "at": "2026-11-30T03:41+00:00",
+        "body": "I returned the air fryer from order BW-72908 two weeks ago and still have no refund."
+      },
+      {
+        "author": "agent",
+        "name": "Omar",
+        "at": "2026-11-30T06:23+00:00",
+        "body": "Hi Carlos,\n\nI'm sorry about this, I understand how frustrating it is.\n\nI'm going to pass this to our specialist team who handle this.\n\nOmar, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Carlos Mendes",
+        "at": "2026-12-02T05:11+00:00",
+        "body": "Any update? It's been two days."
+      },
+      {
+        "author": "agent",
+        "name": "Hina",
+        "at": "2026-12-02T11:59+00:00",
+        "body": "Hi Carlos,\n\nI've picked this up from my colleague. Could you please give me your order number and the last 4 digits of the card?\n\nHina, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Carlos Mendes",
+        "at": "2026-12-02T13:16+00:00",
+        "body": "I already gave this in my first message. BW-72908, card ending 4417. This is really frustrating."
+      },
+      {
+        "author": "agent",
+        "name": "Hina",
+        "at": "2026-12-02T21:47+00:00",
+        "body": "Hi Carlos,\n\nYour refund of $89.99 for BW-72908 was processed today. Card refunds take 3-5 business days to appear; the reference is RF-BW-72908.\n\nHappy to help with anything else.\n\nHina, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1073,
+    "subject": "Tracking not updating",
+    "channel": "web_form",
+    "created_at": "2026-12-01T15:45+00:00",
+    "status": "solved",
+    "assignee": "Omar",
+    "requester": {
+      "name": "Nadia Hussain",
+      "email": "nadia.hussain@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Nadia Hussain",
+        "at": "2026-12-01T15:45+00:00",
+        "body": "My order BW-85168 was supposed to arrive yesterday. Can you tell me where it is?"
+      },
+      {
+        "author": "agent",
+        "name": "Omar",
+        "at": "2026-12-01T17:55+00:00",
+        "body": "Hi Nadia,\n\nI'm sorry about this, I understand how frustrating it is.\n\nI've checked with the courier: your parcel was held at the local depot. It's been released and will be delivered tomorrow before 6pm. Here's the updated tracking link: track.brightway.test/BW-85168\n\nLet me know if there's anything else I can do.\n\nOmar, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Nadia Hussain",
+        "at": "2026-12-01T20:08+00:00",
+        "body": "Perfect, thank you!"
+      }
+    ]
+  },
+  {
+    "id": 1011,
+    "subject": "How do I change my delivery address?",
+    "channel": "email",
+    "created_at": "2026-12-02T07:14+00:00",
+    "status": "open",
+    "assignee": "Danish",
+    "requester": {
+      "name": "Daniel Kim",
+      "email": "daniel.kim@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Daniel Kim",
+        "at": "2026-12-02T07:14+00:00",
+        "body": "My discount code WINTER15 isn't working at checkout. What am I doing wrong?"
+      },
+      {
+        "author": "agent",
+        "name": "Danish",
+        "at": "2026-12-03T16:15+00:00",
+        "body": "Thanks for your patience, I'm sorry this happened.\n\nCould you send me your order number?\n\nDanish, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Daniel Kim",
+        "at": "2026-12-03T19:01+00:00",
+        "body": "It's in my first message. BW-60994. Please just fix it."
+      },
+      {
+        "author": "agent",
+        "name": "Danish",
+        "at": "2026-12-04T15:26+00:00",
+        "body": "Hi Daniel,\n\nI've escalated this to the relevant team, they'll be in touch.\n\nDanish, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Daniel Kim",
+        "at": "2026-12-07T11:56+00:00",
+        "body": "Nobody has been in touch. This is the third time I'm writing. I've now called as well and was told to email."
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-12-07T22:26+00:00",
+        "body": "Hi Daniel,\n\nSorry for the wait. Can you confirm your order number so I can check?\n\nSara, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Daniel Kim",
+        "at": "2026-12-08T01:55+00:00",
+        "body": "Unbelievable. BW-60994. For the FOURTH time. If this isn't fixed today I'm disputing the charge and leaving a review."
+      }
+    ]
+  },
+  {
+    "id": 1039,
+    "subject": "Password reset not working",
+    "channel": "chat",
+    "created_at": "2026-12-02T07:33+00:00",
+    "status": "open",
+    "assignee": "Sara",
+    "requester": {
+      "name": "Nadia Hussain",
+      "email": "nadia.hussain@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Nadia Hussain",
+        "at": "2026-12-02T07:33+00:00",
+        "body": "I can't log in. The password reset email never arrives. My email is nadia.hussain@mail.test."
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-12-03T05:30+00:00",
+        "body": "Hi Nadia,\n\nCould you send me the email address on your account?\n\nSara, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Nadia Hussain",
+        "at": "2026-12-03T10:46+00:00",
+        "body": "It's in my first message. nadia.hussain@mail.test. Please just fix it."
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-12-04T13:07+00:00",
+        "body": "I've escalated this to the relevant team, they'll be in touch.\n\nSara, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Nadia Hussain",
+        "at": "2026-12-07T17:33+00:00",
+        "body": "Nobody has been in touch. This is the third time I'm writing. I've now called as well and was told to email."
+      },
+      {
+        "author": "agent",
+        "name": "Hina",
+        "at": "2026-12-08T17:45+00:00",
+        "body": "Hi Nadia,\n\nSorry for the wait. Can you confirm the email address on your account so I can check?\n\nHina, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Nadia Hussain",
+        "at": "2026-12-08T21:10+00:00",
+        "body": "Unbelievable. nadia.hussain@mail.test. For the FOURTH time. If this isn't fixed today I'm disputing the charge and leaving a review."
+      }
+    ]
+  },
+  {
+    "id": 1075,
+    "subject": "Tracking not updating",
+    "channel": "web_form",
+    "created_at": "2026-12-03T20:14+00:00",
+    "status": "solved",
+    "assignee": "Sara",
+    "requester": {
+      "name": "Liam Walsh",
+      "email": "liam.walsh@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Liam Walsh",
+        "at": "2026-12-03T20:14+00:00",
+        "body": "My order BW-63874 was supposed to arrive yesterday. Can you tell me where it is?"
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-12-04T09:40+00:00",
+        "body": "Hi Liam,\n\nThanks for your patience, I'm sorry this happened.\n\nTo look into this, could you send me your order number?\n\nSara, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Liam Walsh",
+        "at": "2026-12-04T15:59+00:00",
+        "body": "I already put that in my first message. Here it is again: BW-63874."
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-12-05T00:51+00:00",
+        "body": "I've checked with the courier: your parcel was held at the local depot. It's been released and will be delivered tomorrow before 6pm. Here's the updated tracking link: track.brightway.test/BW-63874\n\nIs there anything else I can help with?\n\nSara, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1046,
+    "subject": "Delivery late",
+    "channel": "web_form",
+    "created_at": "2026-12-06T09:33+00:00",
+    "status": "solved",
+    "assignee": "Sara",
+    "requester": {
+      "name": "Amna Siddiqui",
+      "email": "amna.siddiqui@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Amna Siddiqui",
+        "at": "2026-12-06T09:33+00:00",
+        "body": "My order BW-96602 was supposed to arrive yesterday. Can you tell me where it is?"
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-12-07T05:00+00:00",
+        "body": "Hi Amna,\n\nI'm sorry about this, I understand how frustrating it is.\n\nTo look into this, could you send me your order number?\n\nSara, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Amna Siddiqui",
+        "at": "2026-12-07T12:08+00:00",
+        "body": "I already put that in my first message. Here it is again: BW-96602."
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-12-07T18:16+00:00",
+        "body": "I've checked with the courier: your parcel was held at the local depot. It's been released and will be delivered tomorrow before 6pm. Here's the updated tracking link: track.brightway.test/BW-96602\n\nHappy to help with anything else.\n\nSara, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1025,
+    "subject": "Can't log in",
+    "channel": "chat",
+    "created_at": "2026-12-07T10:06+00:00",
+    "status": "solved",
+    "assignee": "Omar",
+    "requester": {
+      "name": "Usman Tariq",
+      "email": "usman.tariq@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Usman Tariq",
+        "at": "2026-12-07T10:06+00:00",
+        "body": "I can't log in. The password reset email never arrives. My email is usman.tariq@mail.test."
+      },
+      {
+        "author": "agent",
+        "name": "Omar",
+        "at": "2026-12-07T11:21+00:00",
+        "body": "Hi Usman,\n\nThanks for your patience, I'm sorry this happened.\n\nI'm going to pass this to our specialist team who handle this.\n\nOmar, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Usman Tariq",
+        "at": "2026-12-09T17:47+00:00",
+        "body": "Any update? It's been two days."
+      },
+      {
+        "author": "agent",
+        "name": "Hina",
+        "at": "2026-12-10T03:24+00:00",
+        "body": "Hi Usman,\n\nI've picked this up from my colleague. Could you please give me the email address on your account?\n\nHina, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Usman Tariq",
+        "at": "2026-12-10T07:04+00:00",
+        "body": "I already gave this in my first message. usman.tariq@mail.test. This is really frustrating."
+      },
+      {
+        "author": "agent",
+        "name": "Hina",
+        "at": "2026-12-10T14:48+00:00",
+        "body": "Hi Usman,\n\nI've unlocked your account and sent a fresh reset link to usman.tariq@mail.test; it's valid for 24 hours. If it's not in your inbox, please check spam for 'Brightway Home'.\n\nHappy to help with anything else.\n\nHina, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1065,
+    "subject": "Can't log in",
+    "channel": "chat",
+    "created_at": "2026-12-07T10:11+00:00",
+    "status": "solved",
+    "assignee": "Hina",
+    "requester": {
+      "name": "Ethan Moore",
+      "email": "ethan.moore@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Ethan Moore",
+        "at": "2026-12-07T10:11+00:00",
+        "body": "I can't log in. The password reset email never arrives. My email is ethan.moore@mail.test."
+      },
+      {
+        "author": "agent",
+        "name": "Hina",
+        "at": "2026-12-07T10:55+00:00",
+        "body": "Hi Ethan,\n\nI'm sorry about this, I understand how frustrating it is.\n\nCan you confirm the delivery postcode on the order?\n\nHina, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Ethan Moore",
+        "at": "2026-12-07T13:10+00:00",
+        "body": "It's the one from the order I mentioned."
+      },
+      {
+        "author": "agent",
+        "name": "Hina",
+        "at": "2026-12-07T16:08+00:00",
+        "body": "I've unlocked your account and sent a fresh reset link to ethan.moore@mail.test; it's valid for 24 hours. If it's not in your inbox, please check spam for 'Brightway Home'.\n\nHappy to help with anything else.\n\nHina, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1095,
+    "subject": "Item arrived damaged",
+    "channel": "email",
+    "created_at": "2026-12-07T17:27+00:00",
+    "status": "solved",
+    "assignee": "Hina",
+    "requester": {
+      "name": "Priya Raman",
+      "email": "priya.raman@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Priya Raman",
+        "at": "2026-12-07T17:27+00:00",
+        "body": "My blender (order BW-93193) arrived with a cracked jug. Photo attached."
+      },
+      {
+        "author": "agent",
+        "name": "Hina",
+        "at": "2026-12-07T18:03+00:00",
+        "body": "Hi Priya,\n\nThanks for reaching out, and sorry for the trouble.\n\nI'm going to pass this to our specialist team who handle this.\n\nHina, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Priya Raman",
+        "at": "2026-12-09T23:24+00:00",
+        "body": "Any update? It's been two days."
+      },
+      {
+        "author": "agent",
+        "name": "Omar",
+        "at": "2026-12-10T06:42+00:00",
+        "body": "Hi Priya,\n\nI've picked this up from my colleague. Could you please give me your order number and a photo of the damage?\n\nOmar, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Priya Raman",
+        "at": "2026-12-10T07:49+00:00",
+        "body": "I already gave this in my first message. BW-93193 (photo attached). This is really frustrating."
+      },
+      {
+        "author": "agent",
+        "name": "Omar",
+        "at": "2026-12-10T13:54+00:00",
+        "body": "Hi Priya,\n\nSorry about that. I've arranged a free replacement for BW-93193, shipping today, and a prepaid return label for the faulty unit is in your inbox.\n\nLet me know if there's anything else I can do.\n\nOmar, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1045,
+    "subject": "Password reset not working",
+    "channel": "chat",
+    "created_at": "2026-12-08T07:28+00:00",
+    "status": "open",
+    "assignee": "Omar",
+    "requester": {
+      "name": "James Carter",
+      "email": "james.carter@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "James Carter",
+        "at": "2026-12-08T07:28+00:00",
+        "body": "I can't log in. The password reset email never arrives. My email is james.carter@mail.test."
+      },
+      {
+        "author": "agent",
+        "name": "Omar",
+        "at": "2026-12-08T23:42+00:00",
+        "body": "Could you send me the email address on your account?\n\nOmar, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "James Carter",
+        "at": "2026-12-09T02:44+00:00",
+        "body": "It's in my first message. james.carter@mail.test. Please just fix it."
+      },
+      {
+        "author": "agent",
+        "name": "Omar",
+        "at": "2026-12-10T08:40+00:00",
+        "body": "Hi James,\n\nI've escalated this to the relevant team, they'll be in touch.\n\nOmar, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "James Carter",
+        "at": "2026-12-13T06:01+00:00",
+        "body": "Nobody has been in touch. This is the third time I'm writing. I've now called as well and was told to email."
+      },
+      {
+        "author": "agent",
+        "name": "Hina",
+        "at": "2026-12-14T05:46+00:00",
+        "body": "Hi James,\n\nSorry for the wait. Can you confirm the email address on your account so I can check?\n\nHina, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "James Carter",
+        "at": "2026-12-14T07:05+00:00",
+        "body": "Unbelievable. james.carter@mail.test. For the FOURTH time. If this isn't fixed today I'm disputing the charge and leaving a review."
+      }
+    ]
+  },
+  {
+    "id": 1038,
+    "subject": "Tracking not updating",
+    "channel": "web_form",
+    "created_at": "2026-12-08T16:14+00:00",
+    "status": "solved",
+    "assignee": "Bilal",
+    "requester": {
+      "name": "Fatima Noor",
+      "email": "fatima.noor@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Fatima Noor",
+        "at": "2026-12-08T16:14+00:00",
+        "body": "Hi, I ordered a stand mixer on Dec 02 (order BW-57933) and it still hasn't arrived. Tracking hasn't moved in 4 days."
+      },
+      {
+        "author": "agent",
+        "name": "Bilal",
+        "at": "2026-12-08T17:36+00:00",
+        "body": "Hi Fatima,\n\nI'm going to pass this to our specialist team who handle this.\n\nBilal, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Fatima Noor",
+        "at": "2026-12-10T11:10+00:00",
+        "body": "Any update? It's been two days."
+      },
+      {
+        "author": "agent",
+        "name": "Danish",
+        "at": "2026-12-10T15:42+00:00",
+        "body": "Hi Fatima,\n\nI've picked this up from my colleague. Could you please give me your order number?\n\nDanish, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Fatima Noor",
+        "at": "2026-12-10T19:46+00:00",
+        "body": "I already gave this in my first message. BW-57933. This is really frustrating."
+      },
+      {
+        "author": "agent",
+        "name": "Danish",
+        "at": "2026-12-11T06:41+00:00",
+        "body": "Hi Fatima,\n\nI've checked with the courier: your parcel was held at the local depot. It's been released and will be delivered tomorrow before 6pm. Here's the updated tracking link: track.brightway.test/BW-57933\n\nDanish, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1012,
+    "subject": "Question about warranty",
+    "channel": "email",
+    "created_at": "2026-12-09T03:50+00:00",
+    "status": "solved",
+    "assignee": "Hina",
+    "requester": {
+      "name": "Daniel Kim",
+      "email": "daniel.kim@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Daniel Kim",
+        "at": "2026-12-09T03:50+00:00",
+        "body": "Does the 2-year warranty cover the coffee machine from order BW-47144 if I bought it on sale?"
+      },
+      {
+        "author": "agent",
+        "name": "Hina",
+        "at": "2026-12-09T05:46+00:00",
+        "body": "Hi Daniel,\n\nI'm sorry about this, I understand how frustrating it is.\n\nCan you confirm the delivery postcode on the order?\n\nHina, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Daniel Kim",
+        "at": "2026-12-09T06:42+00:00",
+        "body": "It's the one from the order I mentioned."
+      },
+      {
+        "author": "agent",
+        "name": "Hina",
+        "at": "2026-12-09T09:34+00:00",
+        "body": "Hi Daniel,\n\nDone: I've updated the address on BW-47144. For future orders you can change it under Account > Orders > Edit address until the order ships.\n\nHappy to help with anything else.\n\nHina, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1080,
+    "subject": "Question about warranty",
+    "channel": "web_form",
+    "created_at": "2026-12-10T07:32+00:00",
+    "status": "solved",
+    "assignee": "Bilal",
+    "requester": {
+      "name": "Liam Walsh",
+      "email": "liam.walsh@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Liam Walsh",
+        "at": "2026-12-10T07:32+00:00",
+        "body": "Does the 2-year warranty cover the coffee machine from order BW-95637 if I bought it on sale?"
+      },
+      {
+        "author": "agent",
+        "name": "Bilal",
+        "at": "2026-12-10T08:24+00:00",
+        "body": "I'm sorry about this, I understand how frustrating it is.\n\nI'm going to pass this to our specialist team who handle this.\n\nBilal, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Liam Walsh",
+        "at": "2026-12-12T14:19+00:00",
+        "body": "Any update? It's been two days."
+      },
+      {
+        "author": "agent",
+        "name": "Hina",
+        "at": "2026-12-12T20:06+00:00",
+        "body": "Hi Liam,\n\nI've picked this up from my colleague. Could you please give me your order number?\n\nHina, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Liam Walsh",
+        "at": "2026-12-13T00:03+00:00",
+        "body": "I already gave this in my first message. BW-95637. This is really frustrating."
+      },
+      {
+        "author": "agent",
+        "name": "Hina",
+        "at": "2026-12-13T08:50+00:00",
+        "body": "Hi Liam,\n\nDone: I've updated the address on BW-95637. For future orders you can change it under Account > Orders > Edit address until the order ships.\n\nHappy to help with anything else.\n\nHina, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1049,
+    "subject": "Password reset not working",
+    "channel": "email",
+    "created_at": "2026-12-10T11:51+00:00",
+    "status": "solved",
+    "assignee": "Sara",
+    "requester": {
+      "name": "Ayesha Khan",
+      "email": "ayesha.khan@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Ayesha Khan",
+        "at": "2026-12-10T11:51+00:00",
+        "body": "Reset link says 'expired' every time I click it. Account email ayesha.khan@mail.test."
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-12-10T14:32+00:00",
+        "body": "Hi Ayesha,\n\nI'm going to pass this to our specialist team who handle this.\n\nSara, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Ayesha Khan",
+        "at": "2026-12-12T19:10+00:00",
+        "body": "Any update? It's been two days."
+      },
+      {
+        "author": "agent",
+        "name": "Hina",
+        "at": "2026-12-12T23:29+00:00",
+        "body": "Hi Ayesha,\n\nI've picked this up from my colleague. Could you please give me the email address on your account?\n\nHina, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Ayesha Khan",
+        "at": "2026-12-13T01:43+00:00",
+        "body": "I already gave this in my first message. ayesha.khan@mail.test. This is really frustrating."
+      },
+      {
+        "author": "agent",
+        "name": "Hina",
+        "at": "2026-12-13T14:22+00:00",
+        "body": "Hi Ayesha,\n\nI've unlocked your account and sent a fresh reset link to ayesha.khan@mail.test; it's valid for 24 hours. If it's not in your inbox, please check spam for 'Brightway Home'.\n\nIs there anything else I can help with?\n\nHina, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1004,
+    "subject": "Product stopped working",
+    "channel": "email",
+    "created_at": "2026-12-10T15:18+00:00",
+    "status": "solved",
+    "assignee": "Sara",
+    "requester": {
+      "name": "Noah Fischer",
+      "email": "noah.fischer@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Noah Fischer",
+        "at": "2026-12-10T15:18+00:00",
+        "body": "The kettle from order BW-74083 started leaking after a week. It's dangerous to use."
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-12-11T12:31+00:00",
+        "body": "Hi Noah,\n\nThanks for your patience, I'm sorry this happened.\n\nTo look into this, could you send me your order number and a photo of the damage?\n\nSara, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Noah Fischer",
+        "at": "2026-12-11T18:12+00:00",
+        "body": "I already put that in my first message. Here it is again: BW-74083 (photo attached)."
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-12-12T01:04+00:00",
+        "body": "Hi Noah,\n\nSorry about that. I've arranged a free replacement for BW-74083, shipping today, and a prepaid return label for the faulty unit is in your inbox.\n\nSara, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1019,
+    "subject": "Item arrived damaged",
+    "channel": "email",
+    "created_at": "2026-12-12T04:31+00:00",
+    "status": "solved",
+    "assignee": "Bilal",
+    "requester": {
+      "name": "Emily Chen",
+      "email": "emily.chen@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Emily Chen",
+        "at": "2026-12-12T04:31+00:00",
+        "body": "The vacuum from BW-85964 stopped charging after 10 days."
+      },
+      {
+        "author": "agent",
+        "name": "Bilal",
+        "at": "2026-12-12T12:59+00:00",
+        "body": "To look into this, could you send me your order number and a photo of the damage?\n\nBilal, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Emily Chen",
+        "at": "2026-12-12T16:13+00:00",
+        "body": "I already put that in my first message. Here it is again: BW-85964 (photo attached)."
+      },
+      {
+        "author": "agent",
+        "name": "Bilal",
+        "at": "2026-12-13T03:38+00:00",
+        "body": "Sorry about that. I've arranged a free replacement for BW-85964, shipping today, and a prepaid return label for the faulty unit is in your inbox.\n\nBilal, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1042,
+    "subject": "Can't log in",
+    "channel": "email",
+    "created_at": "2026-12-12T06:28+00:00",
+    "status": "solved",
+    "assignee": "Sara",
+    "requester": {
+      "name": "Ayesha Khan",
+      "email": "ayesha.khan@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Ayesha Khan",
+        "at": "2026-12-12T06:28+00:00",
+        "body": "I can't log in. The password reset email never arrives. My email is ayesha.khan@mail.test."
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-12-12T08:25+00:00",
+        "body": "Hi Ayesha,\n\nI'm sorry about this, I understand how frustrating it is.\n\nI've unlocked your account and sent a fresh reset link to ayesha.khan@mail.test; it's valid for 24 hours. If it's not in your inbox, please check spam for 'Brightway Home'.\n\nSara, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Ayesha Khan",
+        "at": "2026-12-12T11:37+00:00",
+        "body": "Thanks, that's sorted."
+      }
+    ]
+  },
+  {
+    "id": 1068,
+    "subject": "Where is my refund?",
+    "channel": "email",
+    "created_at": "2026-12-12T15:08+00:00",
+    "status": "open",
+    "assignee": "Sara",
+    "requester": {
+      "name": "Hamza Ali",
+      "email": "hamza.ali@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Hamza Ali",
+        "at": "2026-12-12T15:08+00:00",
+        "body": "Hello, you confirmed my return for BW-91206 on the 3rd but the money isn't back on my card."
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-12-13T13:33+00:00",
+        "body": "Hi Hamza,\n\nCould you send me your order number and the last 4 digits of the card?\n\nSara, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Hamza Ali",
+        "at": "2026-12-13T16:57+00:00",
+        "body": "It's in my first message. BW-91206, card ending 4417. Please just fix it."
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-12-14T14:01+00:00",
+        "body": "Hi Hamza,\n\nI've escalated this to the relevant team, they'll be in touch.\n\nSara, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Hamza Ali",
+        "at": "2026-12-17T14:19+00:00",
+        "body": "Nobody has been in touch. This is the third time I'm writing. I've now called as well and was told to email."
+      },
+      {
+        "author": "agent",
+        "name": "Danish",
+        "at": "2026-12-18T20:11+00:00",
+        "body": "Hi Hamza,\n\nSorry for the wait. Can you confirm your order number and the last 4 digits of the card so I can check?\n\nDanish, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Hamza Ali",
+        "at": "2026-12-18T23:13+00:00",
+        "body": "Unbelievable. BW-91206, card ending 4417. For the FOURTH time. If this isn't fixed today I'm disputing the charge and leaving a review."
+      }
+    ]
+  },
+  {
+    "id": 1090,
+    "subject": "Wrong amount charged",
+    "channel": "chat",
+    "created_at": "2026-12-13T18:14+00:00",
+    "status": "solved",
+    "assignee": "Hina",
+    "requester": {
+      "name": "Lucas Martin",
+      "email": "lucas.martin@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Lucas Martin",
+        "at": "2026-12-13T18:14+00:00",
+        "body": "I was charged twice for order BW-47101. Two payments of $64.50 on my statement."
+      },
+      {
+        "author": "agent",
+        "name": "Hina",
+        "at": "2026-12-13T19:15+00:00",
+        "body": "Hi Lucas,\n\nThanks for reaching out, and sorry for the trouble.\n\nI'm going to pass this to our specialist team who handle this.\n\nHina, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Lucas Martin",
+        "at": "2026-12-16T00:16+00:00",
+        "body": "Any update? It's been two days."
+      },
+      {
+        "author": "agent",
+        "name": "Omar",
+        "at": "2026-12-16T09:54+00:00",
+        "body": "Hi Lucas,\n\nI've picked this up from my colleague. Could you please give me your order number and a screenshot of the charges?\n\nOmar, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Lucas Martin",
+        "at": "2026-12-16T12:11+00:00",
+        "body": "I already gave this in my first message. BW-47101 (screenshot attached). This is really frustrating."
+      },
+      {
+        "author": "agent",
+        "name": "Omar",
+        "at": "2026-12-16T19:24+00:00",
+        "body": "Hi Lucas,\n\nYou're right: the second charge on BW-47101 was a duplicate authorisation. I've voided it, so it will drop off your statement within 2 business days.\n\nIs there anything else I can help with?\n\nOmar, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1043,
+    "subject": "Password reset not working",
+    "channel": "email",
+    "created_at": "2026-12-14T09:41+00:00",
+    "status": "solved",
+    "assignee": "Bilal",
+    "requester": {
+      "name": "Daniel Kim",
+      "email": "daniel.kim@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Daniel Kim",
+        "at": "2026-12-14T09:41+00:00",
+        "body": "Reset link says 'expired' every time I click it. Account email daniel.kim@mail.test."
+      },
+      {
+        "author": "agent",
+        "name": "Bilal",
+        "at": "2026-12-14T10:49+00:00",
+        "body": "Hi Daniel,\n\nCan you confirm the delivery postcode on the order?\n\nBilal, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Daniel Kim",
+        "at": "2026-12-14T13:35+00:00",
+        "body": "Sure, it's 75201."
+      },
+      {
+        "author": "agent",
+        "name": "Bilal",
+        "at": "2026-12-14T16:34+00:00",
+        "body": "I've unlocked your account and sent a fresh reset link to daniel.kim@mail.test; it's valid for 24 hours. If it's not in your inbox, please check spam for 'Brightway Home'.\n\nHappy to help with anything else.\n\nBilal, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1003,
+    "subject": "Kettle leaking",
+    "channel": "chat",
+    "created_at": "2026-12-15T07:07+00:00",
+    "status": "solved",
+    "assignee": "Omar",
+    "requester": {
+      "name": "Emily Chen",
+      "email": "emily.chen@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Emily Chen",
+        "at": "2026-12-15T07:07+00:00",
+        "body": "My blender (order BW-50385) arrived with a cracked jug. Photo attached."
+      },
+      {
+        "author": "agent",
+        "name": "Omar",
+        "at": "2026-12-15T16:00+00:00",
+        "body": "I'm sorry about this, I understand how frustrating it is.\n\nTo look into this, could you send me your order number and a photo of the damage?\n\nOmar, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Emily Chen",
+        "at": "2026-12-15T18:39+00:00",
+        "body": "I already put that in my first message. Here it is again: BW-50385 (photo attached)."
+      },
+      {
+        "author": "agent",
+        "name": "Omar",
+        "at": "2026-12-16T08:31+00:00",
+        "body": "Hi Emily,\n\nSorry about that. I've arranged a free replacement for BW-50385, shipping today, and a prepaid return label for the faulty unit is in your inbox.\n\nHappy to help with anything else.\n\nOmar, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1091,
+    "subject": "Delivery late",
+    "channel": "chat",
+    "created_at": "2026-12-15T10:35+00:00",
+    "status": "solved",
+    "assignee": "Omar",
+    "requester": {
+      "name": "Sana Iqbal",
+      "email": "sana.iqbal@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Sana Iqbal",
+        "at": "2026-12-15T10:35+00:00",
+        "body": "Tracking for BW-80387 says 'label created' for a week now. Is it actually shipped?"
+      },
+      {
+        "author": "agent",
+        "name": "Omar",
+        "at": "2026-12-16T08:15+00:00",
+        "body": "Hi Sana,\n\nThanks for your patience, I'm sorry this happened.\n\nTo look into this, could you send me your order number?\n\nOmar, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Sana Iqbal",
+        "at": "2026-12-16T10:59+00:00",
+        "body": "I already put that in my first message. Here it is again: BW-80387."
+      },
+      {
+        "author": "agent",
+        "name": "Omar",
+        "at": "2026-12-17T00:18+00:00",
+        "body": "Hi Sana,\n\nI've checked with the courier: your parcel was held at the local depot. It's been released and will be delivered tomorrow before 6pm. Here's the updated tracking link: track.brightway.test/BW-80387\n\nLet me know if there's anything else I can do.\n\nOmar, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1040,
+    "subject": "Where is my refund?",
+    "channel": "email",
+    "created_at": "2026-12-15T16:32+00:00",
+    "status": "solved",
+    "assignee": "Omar",
+    "requester": {
+      "name": "Hamza Ali",
+      "email": "hamza.ali@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Hamza Ali",
+        "at": "2026-12-15T16:32+00:00",
+        "body": "Hello, you confirmed my return for BW-84831 on the 3rd but the money isn't back on my card."
+      },
+      {
+        "author": "agent",
+        "name": "Omar",
+        "at": "2026-12-16T06:26+00:00",
+        "body": "Hi Hamza,\n\nThanks for reaching out, and sorry for the trouble.\n\nTo look into this, could you send me your order number and the last 4 digits of the card?\n\nOmar, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Hamza Ali",
+        "at": "2026-12-16T12:49+00:00",
+        "body": "I already put that in my first message. Here it is again: BW-84831, card ending 4417."
+      },
+      {
+        "author": "agent",
+        "name": "Omar",
+        "at": "2026-12-17T05:36+00:00",
+        "body": "Hi Hamza,\n\nYour refund of $89.99 for BW-84831 was processed today. Card refunds take 3-5 business days to appear; the reference is RF-BW-84831.\n\nIs there anything else I can help with?\n\nOmar, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1006,
+    "subject": "Can't log in",
+    "channel": "web_form",
+    "created_at": "2026-12-16T03:08+00:00",
+    "status": "solved",
+    "assignee": "Bilal",
+    "requester": {
+      "name": "Noah Fischer",
+      "email": "noah.fischer@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Noah Fischer",
+        "at": "2026-12-16T03:08+00:00",
+        "body": "I can't log in. The password reset email never arrives. My email is noah.fischer@mail.test."
+      },
+      {
+        "author": "agent",
+        "name": "Bilal",
+        "at": "2026-12-16T04:06+00:00",
+        "body": "Hi Noah,\n\nCan you confirm the delivery postcode on the order?\n\nBilal, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Noah Fischer",
+        "at": "2026-12-16T05:44+00:00",
+        "body": "It's the one from the order I mentioned."
+      },
+      {
+        "author": "agent",
+        "name": "Bilal",
+        "at": "2026-12-16T08:05+00:00",
+        "body": "I've unlocked your account and sent a fresh reset link to noah.fischer@mail.test; it's valid for 24 hours. If it's not in your inbox, please check spam for 'Brightway Home'.\n\nHappy to help with anything else.\n\nBilal, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1088,
+    "subject": "Can't log in",
+    "channel": "web_form",
+    "created_at": "2026-12-16T19:42+00:00",
+    "status": "open",
+    "assignee": "Sara",
+    "requester": {
+      "name": "Sofia Rossi",
+      "email": "sofia.rossi@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Sofia Rossi",
+        "at": "2026-12-16T19:42+00:00",
+        "body": "I can't log in. The password reset email never arrives. My email is sofia.rossi@mail.test."
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-12-17T13:18+00:00",
+        "body": "Hi Sofia,\n\nI'm sorry about this, I understand how frustrating it is.\n\nCould you send me the email address on your account?\n\nSara, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Sofia Rossi",
+        "at": "2026-12-17T15:42+00:00",
+        "body": "It's in my first message. sofia.rossi@mail.test. Please just fix it."
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-12-18T13:29+00:00",
+        "body": "I've escalated this to the relevant team, they'll be in touch.\n\nSara, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Sofia Rossi",
+        "at": "2026-12-21T03:53+00:00",
+        "body": "Nobody has been in touch. This is the third time I'm writing. I've now called as well and was told to email."
+      },
+      {
+        "author": "agent",
+        "name": "Bilal",
+        "at": "2026-12-22T07:59+00:00",
+        "body": "Hi Sofia,\n\nSorry for the wait. Can you confirm the email address on your account so I can check?\n\nBilal, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Sofia Rossi",
+        "at": "2026-12-22T09:57+00:00",
+        "body": "Unbelievable. sofia.rossi@mail.test. For the FOURTH time. If this isn't fixed today I'm disputing the charge and leaving a review."
+      }
+    ]
+  },
+  {
+    "id": 1047,
+    "subject": "Locked out of account",
+    "channel": "email",
+    "created_at": "2026-12-17T19:23+00:00",
+    "status": "solved",
+    "assignee": "Danish",
+    "requester": {
+      "name": "Fatima Noor",
+      "email": "fatima.noor@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Fatima Noor",
+        "at": "2026-12-17T19:23+00:00",
+        "body": "Reset link says 'expired' every time I click it. Account email fatima.noor@mail.test."
+      },
+      {
+        "author": "agent",
+        "name": "Danish",
+        "at": "2026-12-18T03:47+00:00",
+        "body": "Thanks for your patience, I'm sorry this happened.\n\nCan you confirm the delivery postcode on the order?\n\nDanish, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Fatima Noor",
+        "at": "2026-12-18T05:24+00:00",
+        "body": "Sure, it's 75201."
+      },
+      {
+        "author": "agent",
+        "name": "Danish",
+        "at": "2026-12-18T06:08+00:00",
+        "body": "Hi Fatima,\n\nI've unlocked your account and sent a fresh reset link to fatima.noor@mail.test; it's valid for 24 hours. If it's not in your inbox, please check spam for 'Brightway Home'.\n\nHappy to help with anything else.\n\nDanish, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1082,
+    "subject": "Password reset not working",
+    "channel": "email",
+    "created_at": "2026-12-18T21:26+00:00",
+    "status": "solved",
+    "assignee": "Danish",
+    "requester": {
+      "name": "Priya Raman",
+      "email": "priya.raman@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Priya Raman",
+        "at": "2026-12-18T21:26+00:00",
+        "body": "Reset link says 'expired' every time I click it. Account email priya.raman@mail.test."
+      },
+      {
+        "author": "agent",
+        "name": "Danish",
+        "at": "2026-12-20T05:24+00:00",
+        "body": "Hi Priya,\n\nThanks for your patience, I'm sorry this happened.\n\nTo look into this, could you send me the email address on your account?\n\nDanish, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Priya Raman",
+        "at": "2026-12-20T07:41+00:00",
+        "body": "I already put that in my first message. Here it is again: priya.raman@mail.test."
+      },
+      {
+        "author": "agent",
+        "name": "Danish",
+        "at": "2026-12-20T14:24+00:00",
+        "body": "Hi Priya,\n\nI've unlocked your account and sent a fresh reset link to priya.raman@mail.test; it's valid for 24 hours. If it's not in your inbox, please check spam for 'Brightway Home'.\n\nIs there anything else I can help with?\n\nDanish, Brightway Home Support"
+      }
+    ]
+  },
+  {
+    "id": 1001,
+    "subject": "Refund not received",
+    "channel": "email",
+    "created_at": "2026-12-19T12:34+00:00",
+    "status": "solved",
+    "assignee": "Sara",
+    "requester": {
+      "name": "Hamza Ali",
+      "email": "hamza.ali@mail.test"
+    },
+    "messages": [
+      {
+        "author": "customer",
+        "name": "Hamza Ali",
+        "at": "2026-12-19T12:34+00:00",
+        "body": "I returned the air fryer from order BW-47635 two weeks ago and still have no refund."
+      },
+      {
+        "author": "agent",
+        "name": "Sara",
+        "at": "2026-12-19T14:20+00:00",
+        "body": "Hi Hamza,\n\nI'm going to pass this to our specialist team who handle this.\n\nSara, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Hamza Ali",
+        "at": "2026-12-21T21:55+00:00",
+        "body": "Any update? It's been two days."
+      },
+      {
+        "author": "agent",
+        "name": "Bilal",
+        "at": "2026-12-22T01:04+00:00",
+        "body": "I've picked this up from my colleague. Could you please give me your order number and the last 4 digits of the card?\n\nBilal, Brightway Home Support"
+      },
+      {
+        "author": "customer",
+        "name": "Hamza Ali",
+        "at": "2026-12-22T02:49+00:00",
+        "body": "I already gave this in my first message. BW-47635, card ending 4417. This is really frustrating."
+      },
+      {
+        "author": "agent",
+        "name": "Bilal",
+        "at": "2026-12-22T16:28+00:00",
+        "body": "Your refund of $89.99 for BW-47635 was processed today. Card refunds take 3-5 business days to appear; the reference is RF-BW-47635.\n\nBilal, Brightway Home Support"
+      }
+    ]
+  }
+]
