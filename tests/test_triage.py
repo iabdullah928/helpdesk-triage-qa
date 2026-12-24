@@ -55,8 +55,10 @@ class FakeClaude:
 
     def __init__(self, effort=4):
         global Message, ToolUseBlock, Usage
-        t = pytest.importorskip("anthropic.types", reason="optional: anthropic SDK not installed/loadable")
-        Message, ToolUseBlock, Usage = t.Message, t.ToolUseBlock, t.Usage
+        try:  # optional: on some Windows machines Application Control blocks the SDK's compiled parts
+            from anthropic.types import Message, ToolUseBlock, Usage
+        except ImportError:
+            pytest.skip("anthropic SDK not installed or not loadable")
         self.calls, self.effort = [], effort
         self.messages = self
 
@@ -78,7 +80,7 @@ async def test_claude_path_with_sdk_objects(monkeypatch):
     fake = FakeClaude()
     a = await Scorer(Settings(api_key="x", input_usd_per_mtok=3, output_usd_per_mtok=15), client=fake).score(TICKETS[0])
     call = fake.calls[0]
-    assert call["tool_choice"] == {"type": "tool", "name": "record_assessment"}
+    assert call["tool_choice"] == {"type": "auto"} and call["tools"][0]["name"] == "record_assessment"
     assert "first_response_hours" in call["messages"][0]["content"]  # facts are given to the model
     assert a["effort_score"] == 4 and a["rules"]["R3_no_repeat_ask"]["passed"] is False
     assert a["rules"]["R2_empathy"]["evidence"] == "not assessed"     # missing rule filled in, not dropped
@@ -213,5 +215,40 @@ async def test_claude_path_over_http(monkeypatch):
     client = ClaudeHTTP("sk-test", transport=httpx.MockTransport(handler))
     a = await Scorer(Settings(api_key="sk-test"), client=client).score(TICKETS[0])
     assert a["effort_score"] == 5 and a["rules"]["R6_closing"]["passed"] is False
-    assert sent[0]["tool_choice"] == {"type": "tool", "name": "record_assessment"} and sent[0]["max_tokens"] == 1500
+    assert sent[0]["tool_choice"] == {"type": "auto"} and sent[0]["max_tokens"] == 3000
     assert a["cost_usd"] == pytest.approx((1500 * 3 + 250 * 15) / 1e6)
+
+
+async def test_scorer_retries_when_model_answers_in_text(monkeypatch):
+    from triage.claude_http import ClaudeHTTP
+
+    monkeypatch.setenv("LLM_MODE", "claude")
+    calls = []
+    good = {"topic": "refund", "urgency": "normal", "effort_score": 2, "effort_reason": "one clarification",
+            "effort_drivers": ["clarification"], "rules": []}
+
+    def handler(req):
+        calls.append(json.loads(req.content))
+        content = ([{"type": "text", "text": "Effort looks low."}] if len(calls) == 1
+                   else [{"type": "tool_use", "id": "t", "name": "record_assessment", "input": good}])
+        return httpx.Response(200, json={"id": "m", "type": "message", "role": "assistant", "model": "x",
+                                         "stop_reason": "end_turn", "usage": {"input_tokens": 10, "output_tokens": 5}, "content": content})
+
+    a = await Scorer(Settings(api_key="k"), client=ClaudeHTTP("k", transport=httpx.MockTransport(handler))).score(TICKETS[0])
+    assert a["effort_score"] == 2 and len(calls) == 2 and a["input_tokens"] == 20
+
+
+def test_zendesk_push_is_idempotent(monkeypatch, capsys):
+    import sys
+    import triage.__main__ as cli
+    created = []
+
+    class FakeZD:
+        def __init__(self, *a, **k): pass
+        def count_sample_tickets(self): return 10
+        def create_sample_ticket(self, t): created.append(t["id"]); return 1
+
+    monkeypatch.setattr(cli, "Zendesk", FakeZD)
+    monkeypatch.setattr(sys, "argv", ["triage", "--db", ":memory:", "zendesk-push", "--limit", "10"])
+    cli.main()
+    assert created == [] and "already in Zendesk" in capsys.readouterr().out

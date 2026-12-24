@@ -117,6 +117,9 @@ class Zendesk:
             self._req("PUT", f"/tickets/{zid}.json", json={"ticket": {"status": "solved"}})
         return zid
 
+    def count_sample_tickets(self, query: str = "type:ticket tags:demo_sample") -> int:
+        return int(self._req("GET", "/search/count.json", params={"query": query}).get("count", 0))
+
     # -- pull tickets with their full history
     def fetch_tickets(self, query: str = "type:ticket tags:demo_sample", limit: int = 100) -> list[dict]:
         results = self._req("GET", "/search.json", params={"query": query, "per_page": min(limit, 100)}).get("results", [])

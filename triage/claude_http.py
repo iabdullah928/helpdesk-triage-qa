@@ -35,6 +35,8 @@ def block_to_param(block: Any) -> dict:
         return {"type": "tool_use", "id": block.id, "name": block.name, "input": dict(block.input)}
     if hasattr(block, "model_dump"):
         return block.model_dump(exclude_none=True)
+    if isinstance(block, NS):  # any other block type (e.g. thinking): send back exactly as received
+        return dict(vars(block))
     raise TypeError(f"Cannot serialise content block of type {btype!r}")
 
 

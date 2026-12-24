@@ -50,16 +50,25 @@ class Scorer:
         if self.mode == "mock":
             out, inp, outp = mock_assess(ticket, facts), 0, 0
         else:
-            resp = await self._client.messages.create(
-                model=self.s.model,
-                max_tokens=1500,
-                system=SYSTEM,
-                tools=[TOOL],
-                tool_choice={"type": "tool", "name": "record_assessment"},
-                messages=[{"role": "user", "content": user_message(transcript(ticket), facts)}],
-            )
-            block = next(b for b in resp.content if b.type == "tool_use")
-            out, inp, outp = dict(block.input), resp.usage.input_tokens, resp.usage.output_tokens
+            # Some models don't allow forcing a tool, so ask for it and retry once if it's missing.
+            messages = [{"role": "user", "content": user_message(transcript(ticket), facts)}]
+            inp = outp = 0
+            block = None
+            for _ in range(2):
+                resp = await self._client.messages.create(
+                    model=self.s.model, max_tokens=3000, system=SYSTEM, tools=[TOOL],
+                    tool_choice={"type": "auto"}, messages=messages,
+                )
+                inp += resp.usage.input_tokens
+                outp += resp.usage.output_tokens
+                block = next((b for b in resp.content if b.type == "tool_use" and b.name == "record_assessment"), None)
+                if block is not None:
+                    break
+                messages += [{"role": "assistant", "content": resp.content},
+                             {"role": "user", "content": "Please record your assessment by calling the record_assessment tool now."}]
+            if block is None:
+                raise RuntimeError(f"ticket {ticket['id']}: model did not return an assessment")
+            out = dict(block.input)
 
         rules = {r["rule_id"]: {"passed": r.get("passed"), "evidence": r.get("evidence", "")} for r in out.get("rules", [])}
         rules["R4_first_response_sla"] = {

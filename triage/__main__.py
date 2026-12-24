@@ -124,7 +124,11 @@ def main() -> None:
         print(f"Logged correction for ticket {args.ticket_id}: effort -> {args.effort}")
     elif args.cmd == "zendesk-push":
         zd = Zendesk()
-        for t in load_tickets()[: args.limit]:
+        existing = zd.count_sample_tickets()
+        if existing >= args.limit:
+            print(f"  {existing} demo_sample tickets already in Zendesk; not creating more (re-runs stay idempotent)")
+            return
+        for t in load_tickets()[existing: args.limit]:
             print(f"  created Zendesk ticket {zd.create_sample_ticket(t)} from sample {t['id']}")
     elif args.cmd == "zendesk-sync":
         zd = Zendesk()

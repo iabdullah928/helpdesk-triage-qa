@@ -10,7 +10,7 @@ QA rulebook (judge each rule; use passed=null only when the rule truly does not 
 """ + "\n".join(f"- {r['id']}: {r['text']}" for r in JUDGED_RULES) + """
 
 Be strict and consistent: the same ticket must always get the same score.
-Base every judgement on quotes from the ticket. Always answer by calling record_assessment.
+Base every judgement on quotes from the ticket. Always answer by calling the record_assessment tool, never in plain text.
 """
 
 TOOL = {
