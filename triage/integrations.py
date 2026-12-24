@@ -18,6 +18,7 @@ Zendesk setup (14-day free trial works). Two ways to authenticate:
 from __future__ import annotations
 
 import os
+import time
 
 import httpx
 
@@ -88,7 +89,14 @@ class Zendesk:
         return token
 
     def _req(self, method: str, path: str, **kw) -> dict:
-        res = self.http.request(method, path, **kw)
+        # Trial accounts have low rate limits: wait as Zendesk asks (Retry-After) and try again.
+        for attempt in range(5):
+            res = self.http.request(method, path, **kw)
+            if res.status_code != 429:
+                break
+            wait = min(float(res.headers.get("Retry-After", 10) or 10), 90)
+            print(f"  Zendesk rate limit: waiting {wait:.0f}s (attempt {attempt + 1}/5)")
+            time.sleep(wait)
         if res.status_code == 429:
             raise IntegrationError(f"Zendesk rate limit, retry after {res.headers.get('Retry-After', '?')}s")
         if res.status_code >= 400:
@@ -137,11 +145,14 @@ class Zendesk:
 
     # -- write the score back
     def write_back(self, a: dict) -> dict:
+        tags = [f"effort_{a['effort_score']}", f"topic_{a['topic']}"] + (["effort_high"] if a["effort_score"] >= 4 else [])
         ticket: dict = {
-            "additional_tags": [f"effort_{a['effort_score']}", f"topic_{a['topic']}"] + (["effort_high"] if a["effort_score"] >= 4 else []),
             "comment": {"public": False, "body": f"AI effort score: {a['effort_score']}/5. {a['effort_reason']}\nFailed QA rules: "
                         + (", ".join(r for r, v in a["rules"].items() if v["passed"] is False) or "none")},
         }
         if self.effort_field_id:
             ticket["custom_fields"] = [{"id": int(self.effort_field_id), "value": a["effort_score"]}]
-        return self._req("PUT", f"/tickets/{a['ticket_id']}.json", json={"ticket": ticket})
+        result = self._req("PUT", f"/tickets/{a['ticket_id']}.json", json={"ticket": ticket})
+        # Tags API adds tags without touching existing ones (a plain ticket update ignores additional_tags).
+        self._req("PUT", f"/tickets/{a['ticket_id']}/tags.json", json={"tags": tags})
+        return result

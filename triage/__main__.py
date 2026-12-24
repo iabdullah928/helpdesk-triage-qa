@@ -49,7 +49,7 @@ async def score_tickets(tickets: list[dict], runs: int, store: Store, concurrenc
                     break
                 except Exception as exc:  # noqa: BLE001 - API hiccups are retried, then logged
                     if attempt == 2:
-                        print(f"  ✗ ticket {t['id']} run {run_no}: {exc}")
+                        print(f"  x ticket {t['id']} run {run_no}: {exc}")
                         return
                     await asyncio.sleep(2 ** attempt)
         store.save(batch, run_no, a)
@@ -65,11 +65,11 @@ async def score_tickets(tickets: list[dict], runs: int, store: Store, concurrenc
                 try:
                     slack_alert(a, zendesk.ticket_url(a["ticket_id"]) if zendesk else "")
                 except IntegrationError as exc:
-                    print(f"  ✗ alert failed: {exc}")
+                    print(f"  x alert failed: {exc}")
         if done % 10 == 0:
-            print(f"  {done} assessments…")
+            print(f"  {done} assessments...")
 
-    print(f"Scoring {len(tickets)} tickets × {runs} run(s) with {scorer.mode} ({scorer.s.model if scorer.mode == 'claude' else 'offline mock'})")
+    print(f"Scoring {len(tickets)} tickets x {runs} run(s) with {scorer.mode} ({scorer.s.model if scorer.mode == 'claude' else 'offline mock'})")
     await asyncio.gather(*(one(t, r) for r in range(1, runs + 1) for t in tickets))
     return batch
 

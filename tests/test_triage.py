@@ -148,10 +148,11 @@ async def test_high_effort_alerts_and_zendesk_writeback(tmp_path, monkeypatch):
     assert len(sent) == 2 and "High customer effort (5/5)" in sent[0]["text"]
     assert "acme.zendesk.com/agent/tickets/" in sent[0]["text"]
     puts = [c for c in zd_calls if c[0] == "PUT"]
-    assert len(puts) == 4
-    body = next(b for _, p, b in puts if p.endswith(f"/{high[0]['id']}.json"))["ticket"]
-    assert body["custom_fields"] == [{"id": 360001, "value": 5}]
-    assert "effort_high" in body["additional_tags"] and body["comment"]["public"] is False
+    assert len(puts) == 8  # ticket update + tags call for each of 4 tickets
+    body = next(b for _, p, b in puts if p.endswith(f"/tickets/{high[0]['id']}.json"))["ticket"]
+    assert body["custom_fields"] == [{"id": 360001, "value": 5}] and body["comment"]["public"] is False
+    tags = next(b for _, p, b in puts if p.endswith(f"/tickets/{high[0]['id']}/tags.json"))["tags"]
+    assert "effort_high" in tags and "effort_5" in tags
 
 
 def test_zendesk_fetch_maps_comments():
@@ -252,3 +253,18 @@ def test_zendesk_push_is_idempotent(monkeypatch, capsys):
     monkeypatch.setattr(sys, "argv", ["triage", "--db", ":memory:", "zendesk-push", "--limit", "10"])
     cli.main()
     assert created == [] and "already in Zendesk" in capsys.readouterr().out
+
+
+def test_zendesk_waits_on_rate_limit(monkeypatch):
+    calls = []
+    monkeypatch.setattr("triage.integrations.time.sleep", lambda s: calls.append(("sleep", s)))
+
+    def handler(req):
+        calls.append(("req", req.url.path))
+        if len([c for c in calls if c[0] == "req"]) < 3:
+            return httpx.Response(429, headers={"Retry-After": "44"})
+        return httpx.Response(200, json={"count": 3})
+
+    zd = Zendesk("acme", "e", "t", transport=httpx.MockTransport(handler))
+    assert zd.count_sample_tickets() == 3
+    assert [c for c in calls if c[0] == "sleep"] == [("sleep", 44.0), ("sleep", 44.0)]
