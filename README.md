@@ -67,7 +67,9 @@ Live run on 24 Dec 2026 with `claude-sonnet-5-6`: 50 labelled tickets x 3 runs (
 | Avg cost per ticket | **$0.016** |
 | Avg time per ticket | 4.7 s |
 
-Zendesk (trial account, OAuth): sample tickets created with their history, then scored, with the **Customer effort** field and an internal note written back to each ticket.
+Zendesk (trial account, OAuth): 10 sample tickets created with their history, then scored, with the **Customer effort** field, `effort_*` / `topic_*` / `effort_high` tags and an internal note written back to each ticket.
+
+Reading the disagreements is the useful part: in several "how-to" tickets the sample data's agent reply answers a different question than the customer asked (a quirk of the ticket generator), and Claude scored those higher because the question was never answered. That's arguably the right call, so those labels should be corrected rather than the model.
 
 The reference labels come from the scenario each synthetic ticket was written from (see [Data](#data)), so treat agreement as a sanity check rather than a benchmark. Re-label a real sample by hand before quoting accuracy to a client. Every disagreement is listed in `reports/eval_report.md` for review.
 
