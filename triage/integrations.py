@@ -17,6 +17,7 @@ Zendesk setup (14-day free trial works). Two ways to authenticate:
 
 from __future__ import annotations
 
+import html
 import os
 import time
 
@@ -131,16 +132,31 @@ class Zendesk:
     # -- pull tickets with their full history
     def fetch_tickets(self, query: str = "type:ticket tags:demo_sample", limit: int = 100) -> list[dict]:
         results = self._req("GET", "/search.json", params={"query": query, "per_page": min(limit, 100)}).get("results", [])
+        names: dict[int, str] = {}
+        ids = sorted({zt["requester_id"] for zt in results[:limit] if zt.get("requester_id")})
+        if ids:
+            users = self._req("GET", "/users/show_many.json", params={"ids": ",".join(map(str, ids))}).get("users", [])
+            names = {u["id"]: u.get("name", "") for u in users}
         tickets = []
         for zt in results[:limit]:
             comments = self._req("GET", f"/tickets/{zt['id']}/comments.json").get("comments", [])
-            msgs = [{"author": "customer" if c["author_id"] == zt["requester_id"] else "agent",
-                     "name": "customer" if c["author_id"] == zt["requester_id"] else str(c["author_id"]),
-                     "at": c["created_at"].replace("Z", "+00:00"), "body": c.get("plain_body") or c["body"]} for c in comments]
+            msgs = []
+            for c in comments:
+                if not c.get("public", True):
+                    continue  # skip internal notes (including our own write-backs)
+                body = html.unescape(c.get("plain_body") or c["body"]).replace(" \n ", "\n\n")
+                is_customer = c["author_id"] == zt["requester_id"]
+                name = names.get(zt["requester_id"]) or "Customer"
+                if not is_customer and body.startswith("[") and "]" in body[:30]:  # sample replies are prefixed with the agent's name
+                    name, body = body[1:body.index("]")], body[body.index("]") + 1:].strip()
+                elif not is_customer:
+                    name = "Agent"
+                msgs.append({"author": "customer" if is_customer else "agent", "name": name,
+                             "at": c["created_at"].replace("Z", "+00:00"), "body": body})
             agent = next((tag[6:] for tag in zt.get("tags", []) if tag.startswith("agent_")), str(zt.get("assignee_id") or ""))
             tickets.append({"id": zt["id"], "subject": zt["subject"], "channel": zt.get("via", {}).get("channel", ""),
                             "created_at": zt["created_at"].replace("Z", "+00:00"), "status": "solved" if zt["status"] in ("solved", "closed") else "open",
-                            "assignee": agent, "requester": {"name": "", "email": ""}, "messages": msgs})
+                            "assignee": agent, "requester": {"name": names.get(zt["requester_id"], ""), "email": ""}, "messages": msgs})
         return tickets
 
     # -- write the score back

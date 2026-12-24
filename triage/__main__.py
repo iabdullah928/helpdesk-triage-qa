@@ -4,6 +4,7 @@
     python -m triage score --labelled --runs 3     # the 50 labelled tickets, 3 runs each (for the test report)
     python -m triage eval                          # writes reports/eval_report.md
     python -m triage correct 1042 --effort 4 --reason "Customer had to chase twice"
+    python -m triage dashboard                     # web dashboard on http://localhost:8501
     python -m triage zendesk-push --limit 10       # load sample tickets into a Zendesk trial
     python -m triage zendesk-sync                  # pull from Zendesk, score, write back, alert
 """
@@ -95,6 +96,8 @@ def main() -> None:
     c.add_argument("--by", default="reviewer")
     zp = sub.add_parser("zendesk-push")
     zp.add_argument("--limit", type=int, default=100, help="how many sample tickets to create")
+    d = sub.add_parser("dashboard", help="open the web dashboard")
+    d.add_argument("--port", type=int, default=8501)
     z = sub.add_parser("zendesk-sync")
     z.add_argument("--query", default="type:ticket tags:demo_sample")
     z.add_argument("--no-alert", action="store_true")
@@ -109,7 +112,7 @@ def main() -> None:
         if args.ids:
             tickets = [t for t in tickets if t["id"] in args.ids]
         batch = asyncio.run(score_tickets(tickets, args.runs, store, args.concurrency, alert=args.alert))
-        print(f"Done. Batch {batch}. Next: python -m triage eval   or   streamlit run dashboard.py")
+        print(f"Done. Batch {batch}. Next: python -m triage eval   or   python -m triage dashboard")
     elif args.cmd == "eval":
         batch = args.batch or store.latest_batch()
         if not batch:
@@ -122,6 +125,10 @@ def main() -> None:
     elif args.cmd == "correct":
         store.correct(args.ticket_id, "effort_score", args.effort, args.reason, args.by)
         print(f"Logged correction for ticket {args.ticket_id}: effort -> {args.effort}")
+    elif args.cmd == "dashboard":
+        from .web import main as web_main
+
+        web_main(args.port, args.db)
     elif args.cmd == "zendesk-push":
         zd = Zendesk()
         existing = zd.count_sample_tickets()
@@ -133,6 +140,8 @@ def main() -> None:
     elif args.cmd == "zendesk-sync":
         zd = Zendesk()
         tickets = zd.fetch_tickets(args.query)
+        cache = Path(args.db).parent / "zendesk_tickets.json"  # lets the dashboard show these conversations
+        cache.write_text(json.dumps(tickets, indent=2, ensure_ascii=False))
         batch = asyncio.run(score_tickets(tickets, 1, store, alert=not args.no_alert, zendesk=zd))
         print(f"Scored and wrote back {len(tickets)} Zendesk tickets (batch {batch})")
 

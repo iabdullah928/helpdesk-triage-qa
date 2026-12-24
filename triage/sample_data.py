@@ -130,7 +130,8 @@ def make_ticket(rng: random.Random, tid: int, effort: int, created: datetime) ->
         msgs.append({"author": author, "name": who, "at": now.isoformat(timespec="minutes"), "body": body.format(**fmt)})
 
     first_gap = rng.uniform(*prof["slow"])
-    add("customer", name, rng.choice(t["openers"]), 0)
+    opener = rng.choice(t["openers"])
+    add("customer", name, opener, 0)
 
     # Effort comes from the scenario; the agent's habits add to it
     repeat_ask = effort >= 3 or rng.random() < prof["repeat_ask"]
@@ -167,9 +168,12 @@ def make_ticket(rng: random.Random, tid: int, effort: int, created: datetime) ->
         add("customer", name, f"Unbelievable. {t['value']}. For the FOURTH time. If this isn't fixed today I'm disputing the charge and leaving a review.", rng.uniform(1, 4))
         status = "open"
 
+    subject = rng.choice(t["subjects"])
+    if topic == "howto":  # each how-to question has its own subject line (drawn after, so the random stream is unchanged)
+        subject = t["subjects"][t["openers"].index(opener)]
     return {
         "id": tid,
-        "subject": rng.choice(t["subjects"]),
+        "subject": subject,
         "channel": rng.choice(["email", "email", "web_form", "chat"]),
         "created_at": created.isoformat(timespec="minutes"),
         "status": status,

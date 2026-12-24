@@ -89,7 +89,7 @@
   },
   {
     "id": 1070,
-    "subject": "How to use a discount code",
+    "subject": "How do I change my delivery address?",
     "channel": "email",
     "created_at": "2026-10-29T11:33+00:00",
     "status": "solved",
@@ -361,7 +361,7 @@
   },
   {
     "id": 1060,
-    "subject": "How do I change my delivery address?",
+    "subject": "How to use a discount code",
     "channel": "email",
     "created_at": "2026-11-01T23:16+00:00",
     "status": "solved",
@@ -425,7 +425,7 @@
   },
   {
     "id": 1058,
-    "subject": "How do I change my delivery address?",
+    "subject": "How to use a discount code",
     "channel": "email",
     "created_at": "2026-11-03T02:29+00:00",
     "status": "open",
@@ -777,7 +777,7 @@
   },
   {
     "id": 1057,
-    "subject": "How to use a discount code",
+    "subject": "How do I change my delivery address?",
     "channel": "chat",
     "created_at": "2026-11-07T12:44+00:00",
     "status": "solved",
@@ -815,7 +815,7 @@
   },
   {
     "id": 1020,
-    "subject": "How to use a discount code",
+    "subject": "How do I change my delivery address?",
     "channel": "chat",
     "created_at": "2026-11-08T03:06+00:00",
     "status": "solved",
@@ -1101,7 +1101,7 @@
   },
   {
     "id": 1061,
-    "subject": "How to use a discount code",
+    "subject": "How do I change my delivery address?",
     "channel": "email",
     "created_at": "2026-11-10T13:25+00:00",
     "status": "solved",
@@ -1139,7 +1139,7 @@
   },
   {
     "id": 1034,
-    "subject": "How do I change my delivery address?",
+    "subject": "How to use a discount code",
     "channel": "email",
     "created_at": "2026-11-11T07:58+00:00",
     "status": "solved",
@@ -1209,7 +1209,7 @@
   },
   {
     "id": 1053,
-    "subject": "How do I change my delivery address?",
+    "subject": "How to use a discount code",
     "channel": "email",
     "created_at": "2026-11-12T06:05+00:00",
     "status": "solved",
@@ -1247,7 +1247,7 @@
   },
   {
     "id": 1035,
-    "subject": "How to use a discount code",
+    "subject": "Question about warranty",
     "channel": "chat",
     "created_at": "2026-11-12T09:23+00:00",
     "status": "solved",
@@ -1411,7 +1411,7 @@
   },
   {
     "id": 1089,
-    "subject": "How do I change my delivery address?",
+    "subject": "Question about warranty",
     "channel": "email",
     "created_at": "2026-11-13T17:56+00:00",
     "status": "solved",
@@ -1517,7 +1517,7 @@
   },
   {
     "id": 1007,
-    "subject": "Question about warranty",
+    "subject": "How do I change my delivery address?",
     "channel": "web_form",
     "created_at": "2026-11-14T16:25+00:00",
     "status": "solved",
@@ -1555,7 +1555,7 @@
   },
   {
     "id": 1031,
-    "subject": "Question about warranty",
+    "subject": "How do I change my delivery address?",
     "channel": "email",
     "created_at": "2026-11-15T08:30+00:00",
     "status": "solved",
@@ -1637,7 +1637,7 @@
   },
   {
     "id": 1013,
-    "subject": "Question about warranty",
+    "subject": "How to use a discount code",
     "channel": "email",
     "created_at": "2026-11-16T23:26+00:00",
     "status": "solved",
@@ -2079,7 +2079,7 @@
   },
   {
     "id": 1017,
-    "subject": "How do I change my delivery address?",
+    "subject": "How to use a discount code",
     "channel": "email",
     "created_at": "2026-11-22T08:10+00:00",
     "status": "solved",
@@ -2345,7 +2345,7 @@
   },
   {
     "id": 1030,
-    "subject": "Question about warranty",
+    "subject": "How do I change my delivery address?",
     "channel": "chat",
     "created_at": "2026-11-24T02:50+00:00",
     "status": "solved",
@@ -2927,7 +2927,7 @@
   },
   {
     "id": 1011,
-    "subject": "How do I change my delivery address?",
+    "subject": "How to use a discount code",
     "channel": "email",
     "created_at": "2026-12-02T07:14+00:00",
     "status": "open",

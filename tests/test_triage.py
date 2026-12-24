@@ -157,15 +157,19 @@ async def test_high_effort_alerts_and_zendesk_writeback(tmp_path, monkeypatch):
 
 def test_zendesk_fetch_maps_comments():
     def handler(req):
+        if req.url.path.endswith("/users/show_many.json"):
+            return httpx.Response(200, json={"users": [{"id": 1, "name": "Priya Raman"}]})
         if req.url.path.endswith("/search.json"):
             return httpx.Response(200, json={"results": [{"id": 7, "subject": "Refund", "requester_id": 1, "status": "open",
                                                           "created_at": "2026-11-01T10:00:00Z", "tags": ["agent_hina"], "via": {"channel": "email"}}]})
         return httpx.Response(200, json={"comments": [
             {"author_id": 1, "created_at": "2026-11-01T10:00:00Z", "plain_body": "Where is my refund?", "body": ""},
-            {"author_id": 99, "created_at": "2026-11-01T12:00:00Z", "plain_body": "Hi, checking now.", "body": ""}]})
+            {"author_id": 99, "created_at": "2026-11-01T12:00:00Z", "plain_body": "[Hina] Hi, checking now.", "body": ""},
+            {"author_id": 99, "created_at": "2026-11-01T12:05:00Z", "plain_body": "AI effort score: 2/5", "body": "", "public": False}]})
 
     t = Zendesk("acme", "e", "t", transport=httpx.MockTransport(handler)).fetch_tickets()[0]
-    assert t["assignee"] == "hina" and [m["author"] for m in t["messages"]] == ["customer", "agent"]
+    assert t["assignee"] == "hina" and [m["author"] for m in t["messages"]] == ["customer", "agent"]  # internal note skipped
+    assert t["requester"]["name"] == "Priya Raman" and t["messages"][1]["name"] == "Hina" and t["messages"][1]["body"] == "Hi, checking now."
     assert ticket_facts(t)["first_response_hours"] == 2.0
 
 
