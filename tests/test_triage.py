@@ -2,7 +2,6 @@ import json
 
 import httpx
 import pytest
-from anthropic.types import Message, ToolUseBlock, Usage
 
 from triage.__main__ import LABELS, load_tickets, score_tickets
 from triage.evaluate import evaluate, load_labels, quadratic_weighted_kappa, report_md
@@ -55,6 +54,9 @@ class FakeClaude:
     """Returns real Anthropic SDK objects, as the live API would."""
 
     def __init__(self, effort=4):
+        global Message, ToolUseBlock, Usage
+        t = pytest.importorskip("anthropic.types", reason="optional: anthropic SDK not installed/loadable")
+        Message, ToolUseBlock, Usage = t.Message, t.ToolUseBlock, t.Usage
         self.calls, self.effort = [], effort
         self.messages = self
 
@@ -191,3 +193,25 @@ def test_zendesk_oauth_failure_is_reported():
     handler = lambda req: httpx.Response(401, json={"error": "invalid_client"})
     with pytest.raises(Exception, match="OAuth token request failed \\(401\\)"):
         Zendesk("acme", client_id="x", client_secret="y", transport=httpx.MockTransport(handler))
+
+
+async def test_claude_path_over_http(monkeypatch):
+    """Same as above but with the API faked at the HTTP level: the client the app really uses."""
+    from triage.claude_http import ClaudeHTTP
+
+    monkeypatch.setenv("LLM_MODE", "claude")
+    sent = []
+
+    def handler(req):
+        sent.append(json.loads(req.content))
+        return httpx.Response(200, json={"id": "m", "type": "message", "role": "assistant", "model": "claude-sonnet-5-6",
+                                         "stop_reason": "tool_use", "usage": {"input_tokens": 1500, "output_tokens": 250},
+                                         "content": [{"type": "tool_use", "id": "t", "name": "record_assessment", "input": {
+                                             "topic": "billing", "urgency": "high", "effort_score": 5, "effort_reason": "chased 3 times",
+                                             "effort_drivers": ["multiple_contacts"], "rules": [{"rule_id": "R6_closing", "passed": False, "evidence": "no closing"}]}}]})
+
+    client = ClaudeHTTP("sk-test", transport=httpx.MockTransport(handler))
+    a = await Scorer(Settings(api_key="sk-test"), client=client).score(TICKETS[0])
+    assert a["effort_score"] == 5 and a["rules"]["R6_closing"]["passed"] is False
+    assert sent[0]["tool_choice"] == {"type": "tool", "name": "record_assessment"} and sent[0]["max_tokens"] == 1500
+    assert a["cost_usd"] == pytest.approx((1500 * 3 + 250 * 15) / 1e6)

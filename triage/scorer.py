@@ -40,9 +40,9 @@ class Scorer:
         self.mode = self.s.mode
         self._client = client
         if self._client is None and self.mode == "claude":
-            from anthropic import AsyncAnthropic
+            from .claude_http import ClaudeHTTP  # plain httpx: no compiled dependencies
 
-            self._client = AsyncAnthropic(api_key=self.s.api_key)
+            self._client = ClaudeHTTP(api_key=self.s.api_key)
 
     async def score(self, ticket: dict) -> dict:
         facts = ticket_facts(ticket)

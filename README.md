@@ -31,7 +31,7 @@ You can also use your own tickets: export them to the same JSON shape, or pull t
 python -m venv .venv && source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 cp .env.example .env                                     # add ANTHROPIC_API_KEY for real scores
-pytest                                                   # 12 tests
+pytest                                                   # 13 tests
 
 python -m triage score                                   # score all 100 tickets
 python -m triage score --labelled --runs 3               # 50 labelled tickets x 3 runs, for the test report
